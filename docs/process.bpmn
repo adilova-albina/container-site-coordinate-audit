@@ -1,0 +1,308 @@
+<?xml version='1.0' encoding='utf-8'?>
+<bpmn:definitions xmlns:bpmn="http://www.omg.org/spec/BPMN/20100524/MODEL" xmlns:bpmndi="http://www.omg.org/spec/BPMN/20100524/DI" xmlns:dc="http://www.omg.org/spec/DD/20100524/DC" xmlns:di="http://www.omg.org/spec/DD/20100524/DI" id="Definitions_CoordinateAudit" targetNamespace="https://example.edu/coordinate-audit">
+  <bpmn:process id="Process_CoordinateAudit" name="Уточнение координат контейнерных площадок" isExecutable="false">
+    <bpmn:laneSet id="LaneSet_Main">
+      <bpmn:lane id="Lane_Operator" name="Оператор MVP (отбор и проверка)">
+        <bpmn:flowNodeRef>Event_Start</bpmn:flowNodeRef>
+        <bpmn:flowNodeRef>Task_Select</bpmn:flowNodeRef>
+        <bpmn:flowNodeRef>Task_Assign</bpmn:flowNodeRef>
+        <bpmn:flowNodeRef>Task_Review</bpmn:flowNodeRef>
+        <bpmn:flowNodeRef>Gateway_Accepted</bpmn:flowNodeRef>
+        <bpmn:flowNodeRef>Task_Accept</bpmn:flowNodeRef>
+        <bpmn:flowNodeRef>Task_Return</bpmn:flowNodeRef>
+        <bpmn:flowNodeRef>Gateway_RecordType</bpmn:flowNodeRef>
+      </bpmn:lane>
+      <bpmn:lane id="Lane_Field" name="Обходчик">
+        <bpmn:flowNodeRef>Task_Route</bpmn:flowNodeRef>
+        <bpmn:flowNodeRef>Task_Find</bpmn:flowNodeRef>
+        <bpmn:flowNodeRef>Gateway_Found</bpmn:flowNodeRef>
+        <bpmn:flowNodeRef>Task_Capture</bpmn:flowNodeRef>
+        <bpmn:flowNodeRef>Task_Exception</bpmn:flowNodeRef>
+        <bpmn:flowNodeRef>Task_Submit</bpmn:flowNodeRef>
+      </bpmn:lane>
+      <bpmn:lane id="Lane_System" name="Система учёта">
+        <bpmn:flowNodeRef>Task_Update</bpmn:flowNodeRef>
+        <bpmn:flowNodeRef>Task_Recalc</bpmn:flowNodeRef>
+        <bpmn:flowNodeRef>Event_End</bpmn:flowNodeRef>
+        <bpmn:flowNodeRef>Task_MarkException</bpmn:flowNodeRef>
+        <bpmn:flowNodeRef>Event_ExceptionEnd</bpmn:flowNodeRef>
+      </bpmn:lane>
+    </bpmn:laneSet>
+    <bpmn:startEvent id="Event_Start" name="Начало обхода">
+      <bpmn:outgoing>Flow_1</bpmn:outgoing>
+    </bpmn:startEvent>
+    <bpmn:task id="Task_Select" name="Сформировать очередь по риску">
+      <bpmn:incoming>Flow_1</bpmn:incoming>
+      <bpmn:outgoing>Flow_2</bpmn:outgoing>
+    </bpmn:task>
+    <bpmn:task id="Task_Assign" name="Сгруппировать по зонам и назначить">
+      <bpmn:incoming>Flow_2</bpmn:incoming>
+      <bpmn:outgoing>Flow_3</bpmn:outgoing>
+    </bpmn:task>
+    <bpmn:task id="Task_Route" name="Получить маршрут и список">
+      <bpmn:incoming>Flow_3</bpmn:incoming>
+      <bpmn:incoming>Flow_20</bpmn:incoming>
+      <bpmn:outgoing>Flow_4</bpmn:outgoing>
+    </bpmn:task>
+    <bpmn:task id="Task_Find" name="Найти площадку, сверить адрес">
+      <bpmn:incoming>Flow_4</bpmn:incoming>
+      <bpmn:outgoing>Flow_5</bpmn:outgoing>
+    </bpmn:task>
+    <bpmn:exclusiveGateway id="Gateway_Found" name="Найдена однозначно?">
+      <bpmn:incoming>Flow_5</bpmn:incoming>
+      <bpmn:outgoing>Flow_6</bpmn:outgoing>
+      <bpmn:outgoing>Flow_7</bpmn:outgoing>
+    </bpmn:exclusiveGateway>
+    <bpmn:task id="Task_Capture" name="Снять GPS, точность, время и примечание">
+      <bpmn:incoming>Flow_6</bpmn:incoming>
+      <bpmn:outgoing>Flow_8</bpmn:outgoing>
+    </bpmn:task>
+    <bpmn:task id="Task_Exception" name="Записать причину ненахождения">
+      <bpmn:incoming>Flow_7</bpmn:incoming>
+      <bpmn:outgoing>Flow_9</bpmn:outgoing>
+    </bpmn:task>
+    <bpmn:task id="Task_Submit" name="Передать результат на проверку">
+      <bpmn:incoming>Flow_8</bpmn:incoming>
+      <bpmn:incoming>Flow_9</bpmn:incoming>
+      <bpmn:outgoing>Flow_10</bpmn:outgoing>
+    </bpmn:task>
+    <bpmn:task id="Task_Review" name="Сверить доказательства и дубли">
+      <bpmn:incoming>Flow_10</bpmn:incoming>
+      <bpmn:outgoing>Flow_13</bpmn:outgoing>
+    </bpmn:task>
+    <bpmn:exclusiveGateway id="Gateway_RecordType" name="Координата или исключение?">
+      <bpmn:incoming>Flow_13</bpmn:incoming>
+      <bpmn:outgoing>Flow_17</bpmn:outgoing>
+      <bpmn:outgoing>Flow_18</bpmn:outgoing>
+    </bpmn:exclusiveGateway>
+    <bpmn:exclusiveGateway id="Gateway_Accepted" name="Запись полная?">
+      <bpmn:incoming>Flow_18</bpmn:incoming>
+      <bpmn:outgoing>Flow_12</bpmn:outgoing>
+      <bpmn:outgoing>Flow_11</bpmn:outgoing>
+      <bpmn:incoming>Flow_13</bpmn:incoming>
+      <bpmn:incoming>Flow_13</bpmn:incoming>
+      <bpmn:incoming>Flow_13</bpmn:incoming>
+      <bpmn:incoming>Flow_13</bpmn:incoming>
+    </bpmn:exclusiveGateway>
+    <bpmn:task id="Task_Accept" name="Принять координату, записать журнал">
+      <bpmn:incoming>Flow_12</bpmn:incoming>
+      <bpmn:outgoing>Flow_14</bpmn:outgoing>
+    </bpmn:task>
+    <bpmn:task id="Task_Return" name="Вернуть на уточнение с причиной">
+      <bpmn:incoming>Flow_11</bpmn:incoming>
+      <bpmn:outgoing>Flow_20</bpmn:outgoing>
+    </bpmn:task>
+    <bpmn:task id="Task_MarkException" name="Присвоить статус: исключение / уточнить адрес">
+      <bpmn:incoming>Flow_17</bpmn:incoming>
+      <bpmn:outgoing>Flow_19</bpmn:outgoing>
+    </bpmn:task>
+    <bpmn:endEvent id="Event_ExceptionEnd" name="Исключение ожидает решения">
+      <bpmn:incoming>Flow_19</bpmn:incoming>
+    </bpmn:endEvent>
+    <bpmn:task id="Task_Update" name="Обновить координаты в реестре">
+      <bpmn:incoming>Flow_14</bpmn:incoming>
+      <bpmn:outgoing>Flow_15</bpmn:outgoing>
+    </bpmn:task>
+    <bpmn:task id="Task_Recalc" name="Пересчитать факты вывоза и нормы">
+      <bpmn:incoming>Flow_15</bpmn:incoming>
+      <bpmn:outgoing>Flow_16</bpmn:outgoing>
+    </bpmn:task>
+    <bpmn:endEvent id="Event_End" name="Готово">
+      <bpmn:incoming>Flow_16</bpmn:incoming>
+    </bpmn:endEvent>
+    <bpmn:sequenceFlow id="Flow_1" sourceRef="Event_Start" targetRef="Task_Select" />
+    <bpmn:sequenceFlow id="Flow_2" sourceRef="Task_Select" targetRef="Task_Assign" />
+    <bpmn:sequenceFlow id="Flow_3" sourceRef="Task_Assign" targetRef="Task_Route" />
+    <bpmn:sequenceFlow id="Flow_4" sourceRef="Task_Route" targetRef="Task_Find" />
+    <bpmn:sequenceFlow id="Flow_5" sourceRef="Task_Find" targetRef="Gateway_Found" />
+    <bpmn:sequenceFlow id="Flow_6" name="Да" sourceRef="Gateway_Found" targetRef="Task_Capture" />
+    <bpmn:sequenceFlow id="Flow_7" name="Нет" sourceRef="Gateway_Found" targetRef="Task_Exception" />
+    <bpmn:sequenceFlow id="Flow_8" sourceRef="Task_Capture" targetRef="Task_Submit" />
+    <bpmn:sequenceFlow id="Flow_9" sourceRef="Task_Exception" targetRef="Task_Submit" />
+    <bpmn:sequenceFlow id="Flow_10" sourceRef="Task_Submit" targetRef="Task_Review" />
+    <bpmn:sequenceFlow id="Flow_11" name="Нет — уточнить" sourceRef="Gateway_Accepted" targetRef="Task_Return" />
+    <bpmn:sequenceFlow id="Flow_12" name="Да" sourceRef="Gateway_Accepted" targetRef="Task_Accept" />
+    <bpmn:sequenceFlow id="Flow_13" sourceRef="Task_Review" targetRef="Gateway_RecordType" />
+    <bpmn:sequenceFlow id="Flow_14" sourceRef="Task_Accept" targetRef="Task_Update" />
+    <bpmn:sequenceFlow id="Flow_15" sourceRef="Task_Update" targetRef="Task_Recalc" />
+    <bpmn:sequenceFlow id="Flow_16" sourceRef="Task_Recalc" targetRef="Event_End" />
+    <bpmn:sequenceFlow id="Flow_17" sourceRef="Gateway_RecordType" targetRef="Task_MarkException" name="Исключение" />
+    <bpmn:sequenceFlow id="Flow_18" name="Координата" sourceRef="Gateway_RecordType" targetRef="Gateway_Accepted" />
+    <bpmn:sequenceFlow id="Flow_19" sourceRef="Task_MarkException" targetRef="Event_ExceptionEnd" />
+    <bpmn:sequenceFlow id="Flow_20" name="Повторный выезд по решению оператора" sourceRef="Task_Return" targetRef="Task_Route" />
+  </bpmn:process>
+  <bpmndi:BPMNDiagram id="BPMNDiagram_CoordinateAudit">
+    <bpmndi:BPMNPlane id="BPMNPlane_CoordinateAudit" bpmnElement="Process_CoordinateAudit">
+      <bpmndi:BPMNShape id="Lane_Operator_di" bpmnElement="Lane_Operator" isHorizontal="true">
+        <dc:Bounds x="30" y="40" width="2200" height="210" />
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="Lane_Field_di" bpmnElement="Lane_Field" isHorizontal="true">
+        <dc:Bounds x="30" y="250" width="2200" height="210" />
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="Lane_System_di" bpmnElement="Lane_System" isHorizontal="true">
+        <dc:Bounds x="30" y="460" width="2200" height="150" />
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="Event_Start_di" bpmnElement="Event_Start">
+        <dc:Bounds x="75" y="127" width="36" height="36" />
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="Task_Select_di" bpmnElement="Task_Select">
+        <dc:Bounds x="145" y="105" width="130" height="72" />
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="Task_Assign_di" bpmnElement="Task_Assign">
+        <dc:Bounds x="315" y="105" width="150" height="72" />
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="Task_Route_di" bpmnElement="Task_Route">
+        <dc:Bounds x="500" y="318" width="138" height="72" />
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="Task_Find_di" bpmnElement="Task_Find">
+        <dc:Bounds x="675" y="318" width="145" height="72" />
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="Gateway_Found_di" bpmnElement="Gateway_Found">
+        <dc:Bounds x="855" y="327" width="52" height="52" />
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="Task_Capture_di" bpmnElement="Task_Capture">
+        <dc:Bounds x="950" y="280" width="160" height="72" />
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="Task_Exception_di" bpmnElement="Task_Exception">
+        <dc:Bounds x="950" y="368" width="160" height="60" />
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="Task_Submit_di" bpmnElement="Task_Submit">
+        <dc:Bounds x="1145" y="318" width="148" height="72" />
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="Task_Review_di" bpmnElement="Task_Review">
+        <dc:Bounds x="1322" y="105" width="150" height="72" />
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="Gateway_RecordType_di" bpmnElement="Gateway_RecordType">
+        <dc:Bounds x="1500" y="115" width="52" height="52" />
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="Gateway_Accepted_di" bpmnElement="Gateway_Accepted">
+        <dc:Bounds x="1610" y="115" width="52" height="52" />
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="Task_Accept_di" bpmnElement="Task_Accept">
+        <dc:Bounds x="1700" y="78" width="145" height="72" />
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="Task_Return_di" bpmnElement="Task_Return">
+        <dc:Bounds x="1700" y="158" width="145" height="60" />
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="Task_MarkException_di" bpmnElement="Task_MarkException">
+        <dc:Bounds x="1450" y="493" width="180" height="64" />
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="Event_ExceptionEnd_di" bpmnElement="Event_ExceptionEnd">
+        <dc:Bounds x="1670" y="507" width="36" height="36" />
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="Task_Update_di" bpmnElement="Task_Update">
+        <dc:Bounds x="1770" y="493" width="140" height="64" />
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="Task_Recalc_di" bpmnElement="Task_Recalc">
+        <dc:Bounds x="1930" y="493" width="120" height="64" />
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="Event_End_di" bpmnElement="Event_End">
+        <dc:Bounds x="2110" y="507" width="36" height="36" />
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNEdge id="Flow_1_di" bpmnElement="Flow_1">
+        <di:waypoint x="111" y="145" />
+        <di:waypoint x="145" y="145" />
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="Flow_2_di" bpmnElement="Flow_2">
+        <di:waypoint x="275" y="141" />
+        <di:waypoint x="315" y="141" />
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="Flow_3_di" bpmnElement="Flow_3">
+        <di:waypoint x="465" y="141" />
+        <di:waypoint x="480" y="141" />
+        <di:waypoint x="480" y="354" />
+        <di:waypoint x="500" y="354" />
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="Flow_4_di" bpmnElement="Flow_4">
+        <di:waypoint x="638" y="354" />
+        <di:waypoint x="675" y="354" />
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="Flow_5_di" bpmnElement="Flow_5">
+        <di:waypoint x="820" y="354" />
+        <di:waypoint x="855" y="353" />
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="Flow_6_di" bpmnElement="Flow_6">
+        <di:waypoint x="881" y="327" />
+        <di:waypoint x="881" y="316" />
+        <di:waypoint x="930" y="316" />
+        <di:waypoint x="950" y="316" />
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="Flow_7_di" bpmnElement="Flow_7">
+        <di:waypoint x="881" y="379" />
+        <di:waypoint x="881" y="398" />
+        <di:waypoint x="950" y="398" />
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="Flow_8_di" bpmnElement="Flow_8">
+        <di:waypoint x="1110" y="316" />
+        <di:waypoint x="1145" y="340" />
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="Flow_9_di" bpmnElement="Flow_9">
+        <di:waypoint x="1110" y="398" />
+        <di:waypoint x="1127" y="398" />
+        <di:waypoint x="1127" y="354" />
+        <di:waypoint x="1145" y="354" />
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="Flow_10_di" bpmnElement="Flow_10">
+        <di:waypoint x="1293" y="340" />
+        <di:waypoint x="1322" y="141" />
+        <di:waypoint x="1322" y="141" />
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="Flow_11_di" bpmnElement="Flow_11">
+        <di:waypoint x="1662" y="151" />
+        <di:waypoint x="1680" y="151" />
+        <di:waypoint x="1680" y="188" />
+        <di:waypoint x="1700" y="188" />
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="Flow_12_di" bpmnElement="Flow_12">
+        <di:waypoint x="1662" y="130" />
+        <di:waypoint x="1680" y="130" />
+        <di:waypoint x="1680" y="114" />
+        <di:waypoint x="1700" y="114" />
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="Flow_13_di" bpmnElement="Flow_13">
+        <di:waypoint x="1472" y="141" />
+        <di:waypoint x="1500" y="141" />
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="Flow_14_di" bpmnElement="Flow_14">
+        <di:waypoint x="1845" y="114" />
+        <di:waypoint x="1950" y="114" />
+        <di:waypoint x="1950" y="525" />
+        <di:waypoint x="1750" y="525" />
+        <di:waypoint x="1750" y="525" />
+        <di:waypoint x="1770" y="525" />
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="Flow_15_di" bpmnElement="Flow_15">
+        <di:waypoint x="1910" y="525" />
+        <di:waypoint x="1930" y="525" />
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="Flow_16_di" bpmnElement="Flow_16">
+        <di:waypoint x="2050" y="525" />
+        <di:waypoint x="2110" y="525" />
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="Flow_17_di" bpmnElement="Flow_17">
+        <di:waypoint x="1552" y="141" />
+        <di:waypoint x="1580" y="141" />
+        <di:waypoint x="1580" y="525" />
+        <di:waypoint x="1630" y="525" />
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="Flow_18_di" bpmnElement="Flow_18">
+        <di:waypoint x="1552" y="141" />
+        <di:waypoint x="1580" y="141" />
+        <di:waypoint x="1580" y="114" />
+        <di:waypoint x="1610" y="141" />
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="Flow_19_di" bpmnElement="Flow_19">
+        <di:waypoint x="1630" y="525" />
+        <di:waypoint x="1670" y="525" />
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="Flow_20_di" bpmnElement="Flow_20">
+        <di:waypoint x="1700" y="188" />
+        <di:waypoint x="1680" y="188" />
+        <di:waypoint x="1680" y="225" />
+        <di:waypoint x="490" y="225" />
+        <di:waypoint x="490" y="354" />
+        <di:waypoint x="500" y="354" />
+      </bpmndi:BPMNEdge>
+    </bpmndi:BPMNPlane>
+  </bpmndi:BPMNDiagram>
+</bpmn:definitions>

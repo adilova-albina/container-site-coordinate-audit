@@ -1,0 +1,973 @@
+{
+  "meta": {
+    "note": "Данные выдуманные и сгенерированы для учебной задачи. Адреса, компании и точки не настоящие.",
+    "city": "Учебный город (центр 53.2833, 69.3833)",
+    "coordinateStatus": {
+      "NONE": "координат нет",
+      "APPROXIMATE": "точка приблизительная, ошибка может быть от 50 до 400 м",
+      "CONFIRMED": "точка подтверждена на месте"
+    }
+  },
+  "platforms": [
+    {
+      "id": 1,
+      "number": "P-000001",
+      "address": "ул. Пробная, 25",
+      "zone": "Север",
+      "company": "ТОО «Учебный перевозчик 1»",
+      "containers": 1,
+      "norm": {
+        "text": "1 раз в день",
+        "count": 1,
+        "per": "DAY"
+      },
+      "lat": 53.31379,
+      "lon": 69.424512,
+      "coordinateStatus": "APPROXIMATE"
+    },
+    {
+      "id": 2,
+      "number": "P-000002",
+      "address": "ул. Примерная, 108",
+      "zone": "Север",
+      "company": "ТОО «Учебный перевозчик 1»",
+      "containers": 3,
+      "norm": {
+        "text": "1 раз в день",
+        "count": 1,
+        "per": "DAY"
+      },
+      "lat": null,
+      "lon": null,
+      "coordinateStatus": "NONE"
+    },
+    {
+      "id": 3,
+      "number": "P-000003",
+      "address": "мкр. Демо-1, 71",
+      "zone": "Юг",
+      "company": "ТОО «Учебный перевозчик 2»",
+      "containers": 4,
+      "norm": {
+        "text": "3 раза в неделю",
+        "count": 3,
+        "per": "WEEK"
+      },
+      "lat": 53.24894,
+      "lon": 69.395038,
+      "coordinateStatus": "APPROXIMATE"
+    },
+    {
+      "id": 4,
+      "number": "P-000004",
+      "address": "мкр. Демо-1, 57",
+      "zone": "Центр",
+      "company": "ТОО «Учебный перевозчик 2»",
+      "containers": 3,
+      "norm": {
+        "text": "3 раза в неделю",
+        "count": 3,
+        "per": "WEEK"
+      },
+      "lat": 53.271995,
+      "lon": 69.384218,
+      "coordinateStatus": "APPROXIMATE"
+    },
+    {
+      "id": 5,
+      "number": "P-000005",
+      "address": "ул. Учебная, 52",
+      "zone": "Запад",
+      "company": "ТОО «Учебный перевозчик 2»",
+      "containers": 2,
+      "norm": {
+        "text": "3 раза в неделю",
+        "count": 3,
+        "per": "WEEK"
+      },
+      "lat": 53.280858,
+      "lon": 69.397491,
+      "coordinateStatus": "APPROXIMATE"
+    },
+    {
+      "id": 6,
+      "number": "P-000006",
+      "address": "мкр. Демо-2, 120",
+      "zone": "Юг",
+      "company": "ТОО «Учебный перевозчик 2»",
+      "containers": 2,
+      "norm": {
+        "text": "3 раза в неделю",
+        "count": 3,
+        "per": "WEEK"
+      },
+      "lat": 53.289354,
+      "lon": 69.379567,
+      "coordinateStatus": "APPROXIMATE"
+    },
+    {
+      "id": 7,
+      "number": "P-000007",
+      "address": "мкр. Демо-2, 52",
+      "zone": "Восток",
+      "company": "ТОО «Учебный перевозчик 1»",
+      "containers": 5,
+      "norm": {
+        "text": "3 раза в неделю",
+        "count": 3,
+        "per": "WEEK"
+      },
+      "lat": 53.281375,
+      "lon": 69.387201,
+      "coordinateStatus": "APPROXIMATE"
+    },
+    {
+      "id": 8,
+      "number": "P-000008",
+      "address": "ул. Примерная, 6",
+      "zone": "Север",
+      "company": "ТОО «Учебный перевозчик 2»",
+      "containers": 1,
+      "norm": {
+        "text": "3 раза в неделю",
+        "count": 3,
+        "per": "WEEK"
+      },
+      "lat": 53.272208,
+      "lon": 69.350357,
+      "coordinateStatus": "APPROXIMATE"
+    },
+    {
+      "id": 9,
+      "number": "P-000009",
+      "address": "мкр. Демо-1, 25",
+      "zone": "Юг",
+      "company": "ТОО «Учебный перевозчик 1»",
+      "containers": 3,
+      "norm": {
+        "text": "3 раза в неделю",
+        "count": 3,
+        "per": "WEEK"
+      },
+      "lat": 53.279983,
+      "lon": 69.377419,
+      "coordinateStatus": "APPROXIMATE"
+    },
+    {
+      "id": 10,
+      "number": "P-000010",
+      "address": "ул. Пробная, 33",
+      "zone": "Запад",
+      "company": "ТОО «Учебный перевозчик 2»",
+      "containers": 2,
+      "norm": {
+        "text": "3 раза в неделю",
+        "count": 3,
+        "per": "WEEK"
+      },
+      "lat": null,
+      "lon": null,
+      "coordinateStatus": "NONE"
+    },
+    {
+      "id": 11,
+      "number": "P-000011",
+      "address": "ул. Тестовая, 14",
+      "zone": "Север",
+      "company": "ТОО «Учебный перевозчик 1»",
+      "containers": 1,
+      "norm": {
+        "text": "1 раз в день",
+        "count": 1,
+        "per": "DAY"
+      },
+      "lat": 53.274094,
+      "lon": 69.428362,
+      "coordinateStatus": "APPROXIMATE"
+    },
+    {
+      "id": 12,
+      "number": "P-000012",
+      "address": "ул. Примерная, 96",
+      "zone": "Центр",
+      "company": "ТОО «Учебный перевозчик 1»",
+      "containers": 3,
+      "norm": {
+        "text": "1 раз в день",
+        "count": 1,
+        "per": "DAY"
+      },
+      "lat": 53.283516,
+      "lon": 69.378828,
+      "coordinateStatus": "APPROXIMATE"
+    },
+    {
+      "id": 13,
+      "number": "P-000013",
+      "address": "ул. Тестовая, 95",
+      "zone": "Север",
+      "company": "ТОО «Учебный перевозчик 1»",
+      "containers": 2,
+      "norm": {
+        "text": "3 раза в неделю",
+        "count": 3,
+        "per": "WEEK"
+      },
+      "lat": 53.25716,
+      "lon": 69.37034,
+      "coordinateStatus": "APPROXIMATE"
+    },
+    {
+      "id": 14,
+      "number": "P-000014",
+      "address": "мкр. Демо-1, 63",
+      "zone": "Юг",
+      "company": "ТОО «Учебный перевозчик 1»",
+      "containers": 4,
+      "norm": {
+        "text": "1 раз в день",
+        "count": 1,
+        "per": "DAY"
+      },
+      "lat": null,
+      "lon": null,
+      "coordinateStatus": "NONE"
+    },
+    {
+      "id": 15,
+      "number": "P-000015",
+      "address": "мкр. Демо-1, 67",
+      "zone": "Восток",
+      "company": "ТОО «Учебный перевозчик 1»",
+      "containers": 4,
+      "norm": {
+        "text": "3 раза в неделю",
+        "count": 3,
+        "per": "WEEK"
+      },
+      "lat": null,
+      "lon": null,
+      "coordinateStatus": "NONE"
+    },
+    {
+      "id": 16,
+      "number": "P-000016",
+      "address": "мкр. Демо-2, 48",
+      "zone": "Север",
+      "company": "ТОО «Учебный перевозчик 2»",
+      "containers": 2,
+      "norm": {
+        "text": "3 раза в неделю",
+        "count": 3,
+        "per": "WEEK"
+      },
+      "lat": 53.293929,
+      "lon": 69.390001,
+      "coordinateStatus": "APPROXIMATE"
+    },
+    {
+      "id": 17,
+      "number": "P-000017",
+      "address": "ул. Учебная, 34",
+      "zone": "Центр",
+      "company": "ТОО «Учебный перевозчик 2»",
+      "containers": 6,
+      "norm": {
+        "text": "3 раза в неделю",
+        "count": 3,
+        "per": "WEEK"
+      },
+      "lat": 53.287204,
+      "lon": 69.378313,
+      "coordinateStatus": "APPROXIMATE"
+    },
+    {
+      "id": 18,
+      "number": "P-000018",
+      "address": "мкр. Демо-2, 34",
+      "zone": "Восток",
+      "company": "ТОО «Учебный перевозчик 1»",
+      "containers": 1,
+      "norm": {
+        "text": "3 раза в неделю",
+        "count": 3,
+        "per": "WEEK"
+      },
+      "lat": 53.29921,
+      "lon": 69.374032,
+      "coordinateStatus": "APPROXIMATE"
+    },
+    {
+      "id": 19,
+      "number": "P-000019",
+      "address": "ул. Тестовая, 70",
+      "zone": "Юг",
+      "company": "ТОО «Учебный перевозчик 2»",
+      "containers": 4,
+      "norm": {
+        "text": "1 раз в день",
+        "count": 1,
+        "per": "DAY"
+      },
+      "lat": null,
+      "lon": null,
+      "coordinateStatus": "NONE"
+    },
+    {
+      "id": 20,
+      "number": "P-000020",
+      "address": "ул. Примерная, 58",
+      "zone": "Запад",
+      "company": "ТОО «Учебный перевозчик 2»",
+      "containers": 4,
+      "norm": {
+        "text": "3 раза в неделю",
+        "count": 3,
+        "per": "WEEK"
+      },
+      "lat": 53.280218,
+      "lon": 69.41058,
+      "coordinateStatus": "APPROXIMATE"
+    },
+    {
+      "id": 21,
+      "number": "P-000021",
+      "address": "ул. Учебная, 2",
+      "zone": "Центр",
+      "company": "ТОО «Учебный перевозчик 1»",
+      "containers": 3,
+      "norm": {
+        "text": "1 раз в день",
+        "count": 1,
+        "per": "DAY"
+      },
+      "lat": 53.255813,
+      "lon": 69.399356,
+      "coordinateStatus": "APPROXIMATE"
+    },
+    {
+      "id": 22,
+      "number": "P-000022",
+      "address": "мкр. Демо-1, 24",
+      "zone": "Запад",
+      "company": "ТОО «Учебный перевозчик 2»",
+      "containers": 4,
+      "norm": {
+        "text": "1 раз в день",
+        "count": 1,
+        "per": "DAY"
+      },
+      "lat": 53.2855,
+      "lon": 69.336231,
+      "coordinateStatus": "APPROXIMATE"
+    },
+    {
+      "id": 23,
+      "number": "P-000023",
+      "address": "ул. Пробная, 107",
+      "zone": "Юг",
+      "company": "ТОО «Учебный перевозчик 1»",
+      "containers": 2,
+      "norm": {
+        "text": "3 раза в неделю",
+        "count": 3,
+        "per": "WEEK"
+      },
+      "lat": 53.269089,
+      "lon": 69.416141,
+      "coordinateStatus": "APPROXIMATE"
+    },
+    {
+      "id": 24,
+      "number": "P-000024",
+      "address": "ул. Примерная, 78",
+      "zone": "Восток",
+      "company": "ТОО «Учебный перевозчик 2»",
+      "containers": 4,
+      "norm": {
+        "text": "3 раза в неделю",
+        "count": 3,
+        "per": "WEEK"
+      },
+      "lat": 53.286866,
+      "lon": 69.390549,
+      "coordinateStatus": "APPROXIMATE"
+    },
+    {
+      "id": 25,
+      "number": "P-000025",
+      "address": "ул. Пробная, 41",
+      "zone": "Запад",
+      "company": "ТОО «Учебный перевозчик 2»",
+      "containers": 3,
+      "norm": {
+        "text": "3 раза в неделю",
+        "count": 3,
+        "per": "WEEK"
+      },
+      "lat": 53.283026,
+      "lon": 69.367753,
+      "coordinateStatus": "APPROXIMATE"
+    },
+    {
+      "id": 26,
+      "number": "P-000026",
+      "address": "ул. Тестовая, 103",
+      "zone": "Запад",
+      "company": "ТОО «Учебный перевозчик 1»",
+      "containers": 2,
+      "norm": {
+        "text": "1 раз в день",
+        "count": 1,
+        "per": "DAY"
+      },
+      "lat": 53.310415,
+      "lon": 69.347706,
+      "coordinateStatus": "APPROXIMATE"
+    },
+    {
+      "id": 27,
+      "number": "P-000027",
+      "address": "мкр. Демо-2, 19",
+      "zone": "Центр",
+      "company": "ТОО «Учебный перевозчик 1»",
+      "containers": 3,
+      "norm": {
+        "text": "3 раза в неделю",
+        "count": 3,
+        "per": "WEEK"
+      },
+      "lat": 53.306957,
+      "lon": 69.431222,
+      "coordinateStatus": "APPROXIMATE"
+    },
+    {
+      "id": 28,
+      "number": "P-000028",
+      "address": "ул. Пробная, 78",
+      "zone": "Запад",
+      "company": "ТОО «Учебный перевозчик 2»",
+      "containers": 2,
+      "norm": {
+        "text": "1 раз в день",
+        "count": 1,
+        "per": "DAY"
+      },
+      "lat": 53.271995,
+      "lon": 69.384218,
+      "coordinateStatus": "APPROXIMATE"
+    },
+    {
+      "id": 29,
+      "number": "P-000029",
+      "address": "ул. Тестовая, 8",
+      "zone": "Запад",
+      "company": "ТОО «Учебный перевозчик 1»",
+      "containers": 1,
+      "norm": {
+        "text": "3 раза в неделю",
+        "count": 3,
+        "per": "WEEK"
+      },
+      "lat": 53.268526,
+      "lon": 69.333538,
+      "coordinateStatus": "APPROXIMATE"
+    },
+    {
+      "id": 30,
+      "number": "P-000030",
+      "address": "ул. Пробная, 18",
+      "zone": "Юг",
+      "company": "ТОО «Учебный перевозчик 1»",
+      "containers": 3,
+      "norm": {
+        "text": "3 раза в неделю",
+        "count": 3,
+        "per": "WEEK"
+      },
+      "lat": null,
+      "lon": null,
+      "coordinateStatus": "NONE"
+    },
+    {
+      "id": 31,
+      "number": "P-000031",
+      "address": "мкр. Демо-1, 4",
+      "zone": "Юг",
+      "company": "ТОО «Учебный перевозчик 2»",
+      "containers": 2,
+      "norm": {
+        "text": "3 раза в неделю",
+        "count": 3,
+        "per": "WEEK"
+      },
+      "lat": 53.264553,
+      "lon": 69.351653,
+      "coordinateStatus": "APPROXIMATE"
+    },
+    {
+      "id": 32,
+      "number": "P-000032",
+      "address": "мкр. Демо-1, 117",
+      "zone": "Север",
+      "company": "ТОО «Учебный перевозчик 1»",
+      "containers": 5,
+      "norm": {
+        "text": "3 раза в неделю",
+        "count": 3,
+        "per": "WEEK"
+      },
+      "lat": 53.248071,
+      "lon": 69.386677,
+      "coordinateStatus": "APPROXIMATE"
+    },
+    {
+      "id": 33,
+      "number": "P-000033",
+      "address": "ул. Пробная, 88",
+      "zone": "Север",
+      "company": "ТОО «Учебный перевозчик 2»",
+      "containers": 3,
+      "norm": {
+        "text": "1 раз в день",
+        "count": 1,
+        "per": "DAY"
+      },
+      "lat": 53.311271,
+      "lon": 69.378234,
+      "coordinateStatus": "APPROXIMATE"
+    },
+    {
+      "id": 34,
+      "number": "P-000034",
+      "address": "мкр. Демо-1, 86",
+      "zone": "Восток",
+      "company": "ТОО «Учебный перевозчик 2»",
+      "containers": 5,
+      "norm": {
+        "text": "3 раза в неделю",
+        "count": 3,
+        "per": "WEEK"
+      },
+      "lat": 53.323436,
+      "lon": 69.37874,
+      "coordinateStatus": "APPROXIMATE"
+    },
+    {
+      "id": 35,
+      "number": "P-000035",
+      "address": "ул. Примерная, 105",
+      "zone": "Восток",
+      "company": "ТОО «Учебный перевозчик 1»",
+      "containers": 4,
+      "norm": {
+        "text": "3 раза в неделю",
+        "count": 3,
+        "per": "WEEK"
+      },
+      "lat": 53.318079,
+      "lon": 69.356513,
+      "coordinateStatus": "APPROXIMATE"
+    },
+    {
+      "id": 36,
+      "number": "P-000036",
+      "address": "ул. Пробная, 88",
+      "zone": "Центр",
+      "company": "ТОО «Учебный перевозчик 2»",
+      "containers": 2,
+      "norm": {
+        "text": "3 раза в неделю",
+        "count": 3,
+        "per": "WEEK"
+      },
+      "lat": null,
+      "lon": null,
+      "coordinateStatus": "NONE"
+    },
+    {
+      "id": 37,
+      "number": "P-000037",
+      "address": "мкр. Демо-2, 24",
+      "zone": "Запад",
+      "company": "ТОО «Учебный перевозчик 2»",
+      "containers": 6,
+      "norm": {
+        "text": "3 раза в неделю",
+        "count": 3,
+        "per": "WEEK"
+      },
+      "lat": null,
+      "lon": null,
+      "coordinateStatus": "NONE"
+    },
+    {
+      "id": 38,
+      "number": "P-000038",
+      "address": "ул. Пробная, 16",
+      "zone": "Север",
+      "company": "ТОО «Учебный перевозчик 1»",
+      "containers": 3,
+      "norm": {
+        "text": "3 раза в неделю",
+        "count": 3,
+        "per": "WEEK"
+      },
+      "lat": 53.290375,
+      "lon": 69.356868,
+      "coordinateStatus": "APPROXIMATE"
+    },
+    {
+      "id": 39,
+      "number": "P-000039",
+      "address": "ул. Учебная, 106",
+      "zone": "Запад",
+      "company": "ТОО «Учебный перевозчик 2»",
+      "containers": 5,
+      "norm": {
+        "text": "3 раза в неделю",
+        "count": 3,
+        "per": "WEEK"
+      },
+      "lat": null,
+      "lon": null,
+      "coordinateStatus": "NONE"
+    },
+    {
+      "id": 40,
+      "number": "P-000040",
+      "address": "мкр. Демо-2, 94",
+      "zone": "Север",
+      "company": "ТОО «Учебный перевозчик 1»",
+      "containers": 2,
+      "norm": {
+        "text": "1 раз в день",
+        "count": 1,
+        "per": "DAY"
+      },
+      "lat": 53.290659,
+      "lon": 69.349918,
+      "coordinateStatus": "APPROXIMATE"
+    },
+    {
+      "id": 41,
+      "number": "P-000041",
+      "address": "мкр. Демо-1, 25",
+      "zone": "Север",
+      "company": "ТОО «Учебный перевозчик 1»",
+      "containers": 3,
+      "norm": {
+        "text": "3 раза в неделю",
+        "count": 3,
+        "per": "WEEK"
+      },
+      "lat": 53.280597,
+      "lon": 69.417846,
+      "coordinateStatus": "APPROXIMATE"
+    },
+    {
+      "id": 42,
+      "number": "P-000042",
+      "address": "мкр. Демо-1, 94",
+      "zone": "Восток",
+      "company": "ТОО «Учебный перевозчик 1»",
+      "containers": 1,
+      "norm": {
+        "text": "1 раз в день",
+        "count": 1,
+        "per": "DAY"
+      },
+      "lat": 53.300304,
+      "lon": 69.421084,
+      "coordinateStatus": "APPROXIMATE"
+    },
+    {
+      "id": 43,
+      "number": "P-000043",
+      "address": "ул. Примерная, 114",
+      "zone": "Север",
+      "company": "ТОО «Учебный перевозчик 2»",
+      "containers": 3,
+      "norm": {
+        "text": "3 раза в неделю",
+        "count": 3,
+        "per": "WEEK"
+      },
+      "lat": 53.266264,
+      "lon": 69.42618,
+      "coordinateStatus": "APPROXIMATE"
+    },
+    {
+      "id": 44,
+      "number": "P-000044",
+      "address": "ул. Учебная, 61",
+      "zone": "Центр",
+      "company": "ТОО «Учебный перевозчик 2»",
+      "containers": 1,
+      "norm": {
+        "text": "1 раз в день",
+        "count": 1,
+        "per": "DAY"
+      },
+      "lat": 53.283622,
+      "lon": 69.34889,
+      "coordinateStatus": "APPROXIMATE"
+    },
+    {
+      "id": 45,
+      "number": "P-000045",
+      "address": "ул. Пробная, 108",
+      "zone": "Восток",
+      "company": "ТОО «Учебный перевозчик 1»",
+      "containers": 5,
+      "norm": {
+        "text": "3 раза в неделю",
+        "count": 3,
+        "per": "WEEK"
+      },
+      "lat": 53.287009,
+      "lon": 69.372946,
+      "coordinateStatus": "APPROXIMATE"
+    },
+    {
+      "id": 46,
+      "number": "P-000046",
+      "address": "ул. Примерная, 120",
+      "zone": "Центр",
+      "company": "ТОО «Учебный перевозчик 1»",
+      "containers": 5,
+      "norm": {
+        "text": "3 раза в неделю",
+        "count": 3,
+        "per": "WEEK"
+      },
+      "lat": 53.281933,
+      "lon": 69.368935,
+      "coordinateStatus": "APPROXIMATE"
+    },
+    {
+      "id": 47,
+      "number": "P-000047",
+      "address": "мкр. Демо-2, 80",
+      "zone": "Центр",
+      "company": "ТОО «Учебный перевозчик 2»",
+      "containers": 3,
+      "norm": {
+        "text": "3 раза в неделю",
+        "count": 3,
+        "per": "WEEK"
+      },
+      "lat": 53.274558,
+      "lon": 69.391189,
+      "coordinateStatus": "APPROXIMATE"
+    },
+    {
+      "id": 48,
+      "number": "P-000048",
+      "address": "мкр. Демо-2, 100",
+      "zone": "Север",
+      "company": "ТОО «Учебный перевозчик 1»",
+      "containers": 6,
+      "norm": {
+        "text": "3 раза в неделю",
+        "count": 3,
+        "per": "WEEK"
+      },
+      "lat": 53.259205,
+      "lon": 69.342989,
+      "coordinateStatus": "APPROXIMATE"
+    },
+    {
+      "id": 49,
+      "number": "P-000049",
+      "address": "ул. Пробная, 72",
+      "zone": "Запад",
+      "company": "ТОО «Учебный перевозчик 2»",
+      "containers": 3,
+      "norm": {
+        "text": "1 раз в день",
+        "count": 1,
+        "per": "DAY"
+      },
+      "lat": 53.305383,
+      "lon": 69.342575,
+      "coordinateStatus": "APPROXIMATE"
+    },
+    {
+      "id": 50,
+      "number": "P-000050",
+      "address": "ул. Учебная, 115",
+      "zone": "Центр",
+      "company": "ТОО «Учебный перевозчик 2»",
+      "containers": 2,
+      "norm": {
+        "text": "1 раз в день",
+        "count": 1,
+        "per": "DAY"
+      },
+      "lat": 53.306149,
+      "lon": 69.382671,
+      "coordinateStatus": "APPROXIMATE"
+    },
+    {
+      "id": 51,
+      "number": "P-000051",
+      "address": "ул. Учебная, 51",
+      "zone": "Север",
+      "company": "ТОО «Учебный перевозчик 1»",
+      "containers": 1,
+      "norm": {
+        "text": "3 раза в неделю",
+        "count": 3,
+        "per": "WEEK"
+      },
+      "lat": 53.298974,
+      "lon": 69.396725,
+      "coordinateStatus": "APPROXIMATE"
+    },
+    {
+      "id": 52,
+      "number": "P-000052",
+      "address": "мкр. Демо-1, 17",
+      "zone": "Север",
+      "company": "ТОО «Учебный перевозчик 1»",
+      "containers": 4,
+      "norm": {
+        "text": "1 раз в день",
+        "count": 1,
+        "per": "DAY"
+      },
+      "lat": 53.281375,
+      "lon": 69.387201,
+      "coordinateStatus": "APPROXIMATE"
+    },
+    {
+      "id": 53,
+      "number": "P-000053",
+      "address": "ул. Учебная, 108",
+      "zone": "Восток",
+      "company": "ТОО «Учебный перевозчик 1»",
+      "containers": 5,
+      "norm": {
+        "text": "1 раз в день",
+        "count": 1,
+        "per": "DAY"
+      },
+      "lat": 53.290792,
+      "lon": 69.365902,
+      "coordinateStatus": "APPROXIMATE"
+    },
+    {
+      "id": 54,
+      "number": "P-000054",
+      "address": "мкр. Демо-2, 63",
+      "zone": "Север",
+      "company": "ТОО «Учебный перевозчик 1»",
+      "containers": 4,
+      "norm": {
+        "text": "3 раза в неделю",
+        "count": 3,
+        "per": "WEEK"
+      },
+      "lat": 53.297682,
+      "lon": 69.355272,
+      "coordinateStatus": "APPROXIMATE"
+    },
+    {
+      "id": 55,
+      "number": "P-000055",
+      "address": "ул. Тестовая, 60",
+      "zone": "Центр",
+      "company": "ТОО «Учебный перевозчик 2»",
+      "containers": 4,
+      "norm": {
+        "text": "3 раза в неделю",
+        "count": 3,
+        "per": "WEEK"
+      },
+      "lat": null,
+      "lon": null,
+      "coordinateStatus": "NONE"
+    },
+    {
+      "id": 56,
+      "number": "P-000056",
+      "address": "мкр. Демо-1, 37",
+      "zone": "Север",
+      "company": "ТОО «Учебный перевозчик 1»",
+      "containers": 5,
+      "norm": {
+        "text": "3 раза в неделю",
+        "count": 3,
+        "per": "WEEK"
+      },
+      "lat": 53.253039,
+      "lon": 69.390457,
+      "coordinateStatus": "APPROXIMATE"
+    },
+    {
+      "id": 57,
+      "number": "P-000057",
+      "address": "мкр. Демо-1, 62",
+      "zone": "Юг",
+      "company": "ТОО «Учебный перевозчик 1»",
+      "containers": 6,
+      "norm": {
+        "text": "1 раз в день",
+        "count": 1,
+        "per": "DAY"
+      },
+      "lat": 53.271417,
+      "lon": 69.423744,
+      "coordinateStatus": "APPROXIMATE"
+    },
+    {
+      "id": 58,
+      "number": "P-000058",
+      "address": "ул. Учебная, 110",
+      "zone": "Центр",
+      "company": "ТОО «Учебный перевозчик 1»",
+      "containers": 6,
+      "norm": {
+        "text": "3 раза в неделю",
+        "count": 3,
+        "per": "WEEK"
+      },
+      "lat": 53.285309,
+      "lon": 69.358087,
+      "coordinateStatus": "APPROXIMATE"
+    },
+    {
+      "id": 59,
+      "number": "P-000059",
+      "address": "мкр. Демо-2, 2",
+      "zone": "Север",
+      "company": "ТОО «Учебный перевозчик 2»",
+      "containers": 6,
+      "norm": {
+        "text": "1 раз в день",
+        "count": 1,
+        "per": "DAY"
+      },
+      "lat": 53.318079,
+      "lon": 69.356513,
+      "coordinateStatus": "APPROXIMATE"
+    },
+    {
+      "id": 60,
+      "number": "P-000060",
+      "address": "ул. Пробная, 49",
+      "zone": "Восток",
+      "company": "ТОО «Учебный перевозчик 2»",
+      "containers": 5,
+      "norm": {
+        "text": "3 раза в неделю",
+        "count": 3,
+        "per": "WEEK"
+      },
+      "lat": 53.280492,
+      "lon": 69.318694,
+      "coordinateStatus": "APPROXIMATE"
+    }
+  ]
+}
