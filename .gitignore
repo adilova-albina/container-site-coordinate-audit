@@ -1,5 +1,21 @@
+# зависимости и сборка
 node_modules/
 dist/
 *.tsbuildinfo
+
+# окружение
 .env
 .env.*
+
+# Python
+__pycache__/
+*.pyc
+.ruff_cache/
+
+# служебное
+pdf-review/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+~$*

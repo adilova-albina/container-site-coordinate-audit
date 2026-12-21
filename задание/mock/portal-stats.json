@@ -1,0 +1,3601 @@
+{
+  "meta": {
+    "title": "Статистика использования портала",
+    "periodStart": "2026-08-01",
+    "periodEnd": "2026-10-31",
+    "note": "Данные выдуманные, сгенерированы для учебной задачи."
+  },
+  "modules": [
+    {
+      "id": "dashboards",
+      "title": "Дашборды"
+    },
+    {
+      "id": "chat",
+      "title": "Чат"
+    },
+    {
+      "id": "ai_assistant",
+      "title": "AI-помощник"
+    },
+    {
+      "id": "ai_reports",
+      "title": "AI-отчёты"
+    },
+    {
+      "id": "meeting_protocol",
+      "title": "Протоколы совещаний"
+    },
+    {
+      "id": "cloud",
+      "title": "Облако"
+    },
+    {
+      "id": "sync_translator",
+      "title": "Синхронный переводчик"
+    }
+  ],
+  "daily": [
+    {
+      "date": "2026-08-01",
+      "activeUsers": 5,
+      "sessions": 6,
+      "messages": 19,
+      "aiReports": 0
+    },
+    {
+      "date": "2026-08-02",
+      "activeUsers": 3,
+      "sessions": 3,
+      "messages": 7,
+      "aiReports": 0
+    },
+    {
+      "date": "2026-08-03",
+      "activeUsers": 74,
+      "sessions": 88,
+      "messages": 169,
+      "aiReports": 0
+    },
+    {
+      "date": "2026-08-04",
+      "activeUsers": 73,
+      "sessions": 84,
+      "messages": 203,
+      "aiReports": 0
+    },
+    {
+      "date": "2026-08-05",
+      "activeUsers": 74,
+      "sessions": 87,
+      "messages": 145,
+      "aiReports": 0
+    },
+    {
+      "date": "2026-08-06",
+      "activeUsers": 60,
+      "sessions": 68,
+      "messages": 156,
+      "aiReports": 0
+    },
+    {
+      "date": "2026-08-07",
+      "activeUsers": 69,
+      "sessions": 80,
+      "messages": 168,
+      "aiReports": 0
+    },
+    {
+      "date": "2026-08-08",
+      "activeUsers": 6,
+      "sessions": 8,
+      "messages": 10,
+      "aiReports": 0
+    },
+    {
+      "date": "2026-08-09",
+      "activeUsers": 10,
+      "sessions": 12,
+      "messages": 18,
+      "aiReports": 0
+    },
+    {
+      "date": "2026-08-10",
+      "activeUsers": 61,
+      "sessions": 67,
+      "messages": 135,
+      "aiReports": 0
+    },
+    {
+      "date": "2026-08-11",
+      "activeUsers": 69,
+      "sessions": 81,
+      "messages": 150,
+      "aiReports": 0
+    },
+    {
+      "date": "2026-08-12",
+      "activeUsers": 66,
+      "sessions": 80,
+      "messages": 131,
+      "aiReports": 0
+    },
+    {
+      "date": "2026-08-13",
+      "activeUsers": 70,
+      "sessions": 87,
+      "messages": 163,
+      "aiReports": 0
+    },
+    {
+      "date": "2026-08-14",
+      "activeUsers": 77,
+      "sessions": 99,
+      "messages": 207,
+      "aiReports": 0
+    },
+    {
+      "date": "2026-08-15",
+      "activeUsers": 4,
+      "sessions": 4,
+      "messages": 6,
+      "aiReports": 0
+    },
+    {
+      "date": "2026-08-16",
+      "activeUsers": 2,
+      "sessions": 2,
+      "messages": 7,
+      "aiReports": 0
+    },
+    {
+      "date": "2026-08-17",
+      "activeUsers": 79,
+      "sessions": 100,
+      "messages": 193,
+      "aiReports": 0
+    },
+    {
+      "date": "2026-08-18",
+      "activeUsers": 58,
+      "sessions": 72,
+      "messages": 162,
+      "aiReports": 0
+    },
+    {
+      "date": "2026-08-19",
+      "activeUsers": 67,
+      "sessions": 77,
+      "messages": 197,
+      "aiReports": 0
+    },
+    {
+      "date": "2026-08-20",
+      "activeUsers": 59,
+      "sessions": 76,
+      "messages": 141,
+      "aiReports": 0
+    },
+    {
+      "date": "2026-08-21",
+      "activeUsers": 70,
+      "sessions": 88,
+      "messages": 166,
+      "aiReports": 0
+    },
+    {
+      "date": "2026-08-22",
+      "activeUsers": 8,
+      "sessions": 10,
+      "messages": 26,
+      "aiReports": 0
+    },
+    {
+      "date": "2026-08-23",
+      "activeUsers": 2,
+      "sessions": 3,
+      "messages": 10,
+      "aiReports": 0
+    },
+    {
+      "date": "2026-08-24",
+      "activeUsers": 72,
+      "sessions": 85,
+      "messages": 165,
+      "aiReports": 0
+    },
+    {
+      "date": "2026-08-25",
+      "activeUsers": 70,
+      "sessions": 81,
+      "messages": 144,
+      "aiReports": 0
+    },
+    {
+      "date": "2026-08-26",
+      "activeUsers": 78,
+      "sessions": 95,
+      "messages": 224,
+      "aiReports": 0
+    },
+    {
+      "date": "2026-08-27",
+      "activeUsers": 61,
+      "sessions": 82,
+      "messages": 135,
+      "aiReports": 0
+    },
+    {
+      "date": "2026-08-28",
+      "activeUsers": 68,
+      "sessions": 87,
+      "messages": 146,
+      "aiReports": 0
+    },
+    {
+      "date": "2026-08-29",
+      "activeUsers": 10,
+      "sessions": 12,
+      "messages": 15,
+      "aiReports": 0
+    },
+    {
+      "date": "2026-08-30",
+      "activeUsers": 3,
+      "sessions": 3,
+      "messages": 6,
+      "aiReports": 0
+    },
+    {
+      "date": "2026-08-31",
+      "activeUsers": 65,
+      "sessions": 77,
+      "messages": 142,
+      "aiReports": 0
+    },
+    {
+      "date": "2026-09-01",
+      "activeUsers": 80,
+      "sessions": 103,
+      "messages": 182,
+      "aiReports": 0
+    },
+    {
+      "date": "2026-09-02",
+      "activeUsers": 68,
+      "sessions": 82,
+      "messages": 151,
+      "aiReports": 0
+    },
+    {
+      "date": "2026-09-03",
+      "activeUsers": 63,
+      "sessions": 78,
+      "messages": 187,
+      "aiReports": 0
+    },
+    {
+      "date": "2026-09-04",
+      "activeUsers": 72,
+      "sessions": 82,
+      "messages": 158,
+      "aiReports": 0
+    },
+    {
+      "date": "2026-09-05",
+      "activeUsers": 9,
+      "sessions": 10,
+      "messages": 13,
+      "aiReports": 0
+    },
+    {
+      "date": "2026-09-06",
+      "activeUsers": 4,
+      "sessions": 5,
+      "messages": 11,
+      "aiReports": 0
+    },
+    {
+      "date": "2026-09-07",
+      "activeUsers": 72,
+      "sessions": 82,
+      "messages": 160,
+      "aiReports": 0
+    },
+    {
+      "date": "2026-09-08",
+      "activeUsers": 67,
+      "sessions": 84,
+      "messages": 205,
+      "aiReports": 0
+    },
+    {
+      "date": "2026-09-09",
+      "activeUsers": 72,
+      "sessions": 93,
+      "messages": 170,
+      "aiReports": 0
+    },
+    {
+      "date": "2026-09-10",
+      "activeUsers": 70,
+      "sessions": 81,
+      "messages": 143,
+      "aiReports": 0
+    },
+    {
+      "date": "2026-09-11",
+      "activeUsers": 79,
+      "sessions": 99,
+      "messages": 173,
+      "aiReports": 0
+    },
+    {
+      "date": "2026-09-12",
+      "activeUsers": 2,
+      "sessions": 2,
+      "messages": 7,
+      "aiReports": 0
+    },
+    {
+      "date": "2026-09-13",
+      "activeUsers": 4,
+      "sessions": 5,
+      "messages": 0,
+      "aiReports": 0
+    },
+    {
+      "date": "2026-09-14",
+      "activeUsers": 78,
+      "sessions": 92,
+      "messages": 179,
+      "aiReports": 0
+    },
+    {
+      "date": "2026-09-15",
+      "activeUsers": 67,
+      "sessions": 77,
+      "messages": 126,
+      "aiReports": 9
+    },
+    {
+      "date": "2026-09-16",
+      "activeUsers": 84,
+      "sessions": 96,
+      "messages": 146,
+      "aiReports": 11
+    },
+    {
+      "date": "2026-09-17",
+      "activeUsers": 73,
+      "sessions": 90,
+      "messages": 174,
+      "aiReports": 9
+    },
+    {
+      "date": "2026-09-18",
+      "activeUsers": 72,
+      "sessions": 83,
+      "messages": 113,
+      "aiReports": 8
+    },
+    {
+      "date": "2026-09-19",
+      "activeUsers": 8,
+      "sessions": 10,
+      "messages": 22,
+      "aiReports": 4
+    },
+    {
+      "date": "2026-09-20",
+      "activeUsers": 2,
+      "sessions": 3,
+      "messages": 1,
+      "aiReports": 0
+    },
+    {
+      "date": "2026-09-21",
+      "activeUsers": 81,
+      "sessions": 95,
+      "messages": 164,
+      "aiReports": 17
+    },
+    {
+      "date": "2026-09-22",
+      "activeUsers": 83,
+      "sessions": 105,
+      "messages": 182,
+      "aiReports": 16
+    },
+    {
+      "date": "2026-09-23",
+      "activeUsers": 82,
+      "sessions": 94,
+      "messages": 150,
+      "aiReports": 10
+    },
+    {
+      "date": "2026-09-24",
+      "activeUsers": 79,
+      "sessions": 91,
+      "messages": 184,
+      "aiReports": 15
+    },
+    {
+      "date": "2026-09-25",
+      "activeUsers": 95,
+      "sessions": 107,
+      "messages": 210,
+      "aiReports": 23
+    },
+    {
+      "date": "2026-09-26",
+      "activeUsers": 4,
+      "sessions": 5,
+      "messages": 6,
+      "aiReports": 1
+    },
+    {
+      "date": "2026-09-27",
+      "activeUsers": 7,
+      "sessions": 10,
+      "messages": 21,
+      "aiReports": 4
+    },
+    {
+      "date": "2026-09-28",
+      "activeUsers": 84,
+      "sessions": 100,
+      "messages": 192,
+      "aiReports": 17
+    },
+    {
+      "date": "2026-09-29",
+      "activeUsers": 76,
+      "sessions": 91,
+      "messages": 140,
+      "aiReports": 19
+    },
+    {
+      "date": "2026-09-30",
+      "activeUsers": 91,
+      "sessions": 109,
+      "messages": 194,
+      "aiReports": 26
+    },
+    {
+      "date": "2026-10-01",
+      "activeUsers": 75,
+      "sessions": 90,
+      "messages": 162,
+      "aiReports": 23
+    },
+    {
+      "date": "2026-10-02",
+      "activeUsers": 84,
+      "sessions": 102,
+      "messages": 163,
+      "aiReports": 18
+    },
+    {
+      "date": "2026-10-03",
+      "activeUsers": 4,
+      "sessions": 4,
+      "messages": 22,
+      "aiReports": 2
+    },
+    {
+      "date": "2026-10-04",
+      "activeUsers": 4,
+      "sessions": 5,
+      "messages": 0,
+      "aiReports": 2
+    },
+    {
+      "date": "2026-10-05",
+      "activeUsers": 83,
+      "sessions": 101,
+      "messages": 171,
+      "aiReports": 16
+    },
+    {
+      "date": "2026-10-06",
+      "activeUsers": 91,
+      "sessions": 107,
+      "messages": 220,
+      "aiReports": 28
+    },
+    {
+      "date": "2026-10-07",
+      "activeUsers": 91,
+      "sessions": 108,
+      "messages": 159,
+      "aiReports": 14
+    },
+    {
+      "date": "2026-10-08",
+      "activeUsers": 91,
+      "sessions": 112,
+      "messages": 219,
+      "aiReports": 22
+    },
+    {
+      "date": "2026-10-09",
+      "activeUsers": 95,
+      "sessions": 113,
+      "messages": 217,
+      "aiReports": 29
+    },
+    {
+      "date": "2026-10-10",
+      "activeUsers": 7,
+      "sessions": 10,
+      "messages": 19,
+      "aiReports": 1
+    },
+    {
+      "date": "2026-10-11",
+      "activeUsers": 8,
+      "sessions": 12,
+      "messages": 10,
+      "aiReports": 2
+    },
+    {
+      "date": "2026-10-12",
+      "activeUsers": 82,
+      "sessions": 94,
+      "messages": 133,
+      "aiReports": 23
+    },
+    {
+      "date": "2026-10-13",
+      "activeUsers": 100,
+      "sessions": 119,
+      "messages": 216,
+      "aiReports": 31
+    },
+    {
+      "date": "2026-10-14",
+      "activeUsers": 87,
+      "sessions": 102,
+      "messages": 181,
+      "aiReports": 30
+    },
+    {
+      "date": "2026-10-15",
+      "activeUsers": 91,
+      "sessions": 106,
+      "messages": 162,
+      "aiReports": 33
+    },
+    {
+      "date": "2026-10-16",
+      "activeUsers": 95,
+      "sessions": 102,
+      "messages": 164,
+      "aiReports": 32
+    },
+    {
+      "date": "2026-10-17",
+      "activeUsers": 10,
+      "sessions": 11,
+      "messages": 26,
+      "aiReports": 4
+    },
+    {
+      "date": "2026-10-18",
+      "activeUsers": 7,
+      "sessions": 9,
+      "messages": 10,
+      "aiReports": 2
+    },
+    {
+      "date": "2026-10-19",
+      "activeUsers": 89,
+      "sessions": 109,
+      "messages": 219,
+      "aiReports": 30
+    },
+    {
+      "date": "2026-10-20",
+      "activeUsers": 86,
+      "sessions": 104,
+      "messages": 221,
+      "aiReports": 34
+    },
+    {
+      "date": "2026-10-21",
+      "activeUsers": 97,
+      "sessions": 122,
+      "messages": 144,
+      "aiReports": 26
+    },
+    {
+      "date": "2026-10-22",
+      "activeUsers": 98,
+      "sessions": 124,
+      "messages": 214,
+      "aiReports": 20
+    },
+    {
+      "date": "2026-10-23",
+      "activeUsers": 82,
+      "sessions": 91,
+      "messages": 198,
+      "aiReports": 17
+    },
+    {
+      "date": "2026-10-24",
+      "activeUsers": 6,
+      "sessions": 7,
+      "messages": 11,
+      "aiReports": 3
+    },
+    {
+      "date": "2026-10-25",
+      "activeUsers": 6,
+      "sessions": 6,
+      "messages": 10,
+      "aiReports": 2
+    },
+    {
+      "date": "2026-10-26",
+      "activeUsers": 99,
+      "sessions": 112,
+      "messages": 216,
+      "aiReports": 35
+    },
+    {
+      "date": "2026-10-27",
+      "activeUsers": 88,
+      "sessions": 105,
+      "messages": 139,
+      "aiReports": 32
+    },
+    {
+      "date": "2026-10-28",
+      "activeUsers": 91,
+      "sessions": 112,
+      "messages": 142,
+      "aiReports": 28
+    },
+    {
+      "date": "2026-10-29",
+      "activeUsers": 96,
+      "sessions": 114,
+      "messages": 198,
+      "aiReports": 34
+    },
+    {
+      "date": "2026-10-30",
+      "activeUsers": 90,
+      "sessions": 110,
+      "messages": 166,
+      "aiReports": 31
+    },
+    {
+      "date": "2026-10-31",
+      "activeUsers": 5,
+      "sessions": 5,
+      "messages": 15,
+      "aiReports": 0
+    }
+  ],
+  "dailyModuleOpens": [
+    {
+      "date": "2026-08-01",
+      "module": "dashboards",
+      "opens": 2
+    },
+    {
+      "date": "2026-08-01",
+      "module": "chat",
+      "opens": 6
+    },
+    {
+      "date": "2026-08-01",
+      "module": "ai_assistant",
+      "opens": 2
+    },
+    {
+      "date": "2026-08-01",
+      "module": "meeting_protocol",
+      "opens": 1
+    },
+    {
+      "date": "2026-08-01",
+      "module": "sync_translator",
+      "opens": 2
+    },
+    {
+      "date": "2026-08-02",
+      "module": "dashboards",
+      "opens": 3
+    },
+    {
+      "date": "2026-08-02",
+      "module": "chat",
+      "opens": 1
+    },
+    {
+      "date": "2026-08-03",
+      "module": "dashboards",
+      "opens": 55
+    },
+    {
+      "date": "2026-08-03",
+      "module": "chat",
+      "opens": 54
+    },
+    {
+      "date": "2026-08-03",
+      "module": "ai_assistant",
+      "opens": 25
+    },
+    {
+      "date": "2026-08-03",
+      "module": "meeting_protocol",
+      "opens": 26
+    },
+    {
+      "date": "2026-08-03",
+      "module": "cloud",
+      "opens": 14
+    },
+    {
+      "date": "2026-08-03",
+      "module": "sync_translator",
+      "opens": 8
+    },
+    {
+      "date": "2026-08-04",
+      "module": "dashboards",
+      "opens": 49
+    },
+    {
+      "date": "2026-08-04",
+      "module": "chat",
+      "opens": 59
+    },
+    {
+      "date": "2026-08-04",
+      "module": "ai_assistant",
+      "opens": 29
+    },
+    {
+      "date": "2026-08-04",
+      "module": "meeting_protocol",
+      "opens": 18
+    },
+    {
+      "date": "2026-08-04",
+      "module": "cloud",
+      "opens": 12
+    },
+    {
+      "date": "2026-08-04",
+      "module": "sync_translator",
+      "opens": 4
+    },
+    {
+      "date": "2026-08-05",
+      "module": "dashboards",
+      "opens": 64
+    },
+    {
+      "date": "2026-08-05",
+      "module": "chat",
+      "opens": 46
+    },
+    {
+      "date": "2026-08-05",
+      "module": "ai_assistant",
+      "opens": 26
+    },
+    {
+      "date": "2026-08-05",
+      "module": "meeting_protocol",
+      "opens": 19
+    },
+    {
+      "date": "2026-08-05",
+      "module": "cloud",
+      "opens": 20
+    },
+    {
+      "date": "2026-08-05",
+      "module": "sync_translator",
+      "opens": 7
+    },
+    {
+      "date": "2026-08-06",
+      "module": "dashboards",
+      "opens": 43
+    },
+    {
+      "date": "2026-08-06",
+      "module": "chat",
+      "opens": 53
+    },
+    {
+      "date": "2026-08-06",
+      "module": "ai_assistant",
+      "opens": 21
+    },
+    {
+      "date": "2026-08-06",
+      "module": "meeting_protocol",
+      "opens": 10
+    },
+    {
+      "date": "2026-08-06",
+      "module": "cloud",
+      "opens": 14
+    },
+    {
+      "date": "2026-08-06",
+      "module": "sync_translator",
+      "opens": 5
+    },
+    {
+      "date": "2026-08-07",
+      "module": "dashboards",
+      "opens": 51
+    },
+    {
+      "date": "2026-08-07",
+      "module": "chat",
+      "opens": 58
+    },
+    {
+      "date": "2026-08-07",
+      "module": "ai_assistant",
+      "opens": 15
+    },
+    {
+      "date": "2026-08-07",
+      "module": "meeting_protocol",
+      "opens": 15
+    },
+    {
+      "date": "2026-08-07",
+      "module": "cloud",
+      "opens": 10
+    },
+    {
+      "date": "2026-08-07",
+      "module": "sync_translator",
+      "opens": 8
+    },
+    {
+      "date": "2026-08-08",
+      "module": "dashboards",
+      "opens": 7
+    },
+    {
+      "date": "2026-08-08",
+      "module": "chat",
+      "opens": 3
+    },
+    {
+      "date": "2026-08-08",
+      "module": "ai_assistant",
+      "opens": 5
+    },
+    {
+      "date": "2026-08-08",
+      "module": "meeting_protocol",
+      "opens": 1
+    },
+    {
+      "date": "2026-08-08",
+      "module": "sync_translator",
+      "opens": 1
+    },
+    {
+      "date": "2026-08-09",
+      "module": "dashboards",
+      "opens": 9
+    },
+    {
+      "date": "2026-08-09",
+      "module": "chat",
+      "opens": 5
+    },
+    {
+      "date": "2026-08-09",
+      "module": "meeting_protocol",
+      "opens": 3
+    },
+    {
+      "date": "2026-08-09",
+      "module": "cloud",
+      "opens": 4
+    },
+    {
+      "date": "2026-08-09",
+      "module": "sync_translator",
+      "opens": 1
+    },
+    {
+      "date": "2026-08-10",
+      "module": "dashboards",
+      "opens": 44
+    },
+    {
+      "date": "2026-08-10",
+      "module": "chat",
+      "opens": 44
+    },
+    {
+      "date": "2026-08-10",
+      "module": "ai_assistant",
+      "opens": 18
+    },
+    {
+      "date": "2026-08-10",
+      "module": "meeting_protocol",
+      "opens": 18
+    },
+    {
+      "date": "2026-08-10",
+      "module": "cloud",
+      "opens": 12
+    },
+    {
+      "date": "2026-08-10",
+      "module": "sync_translator",
+      "opens": 2
+    },
+    {
+      "date": "2026-08-11",
+      "module": "dashboards",
+      "opens": 44
+    },
+    {
+      "date": "2026-08-11",
+      "module": "chat",
+      "opens": 48
+    },
+    {
+      "date": "2026-08-11",
+      "module": "ai_assistant",
+      "opens": 28
+    },
+    {
+      "date": "2026-08-11",
+      "module": "meeting_protocol",
+      "opens": 14
+    },
+    {
+      "date": "2026-08-11",
+      "module": "cloud",
+      "opens": 15
+    },
+    {
+      "date": "2026-08-11",
+      "module": "sync_translator",
+      "opens": 5
+    },
+    {
+      "date": "2026-08-12",
+      "module": "dashboards",
+      "opens": 56
+    },
+    {
+      "date": "2026-08-12",
+      "module": "chat",
+      "opens": 42
+    },
+    {
+      "date": "2026-08-12",
+      "module": "ai_assistant",
+      "opens": 15
+    },
+    {
+      "date": "2026-08-12",
+      "module": "meeting_protocol",
+      "opens": 15
+    },
+    {
+      "date": "2026-08-12",
+      "module": "cloud",
+      "opens": 12
+    },
+    {
+      "date": "2026-08-12",
+      "module": "sync_translator",
+      "opens": 11
+    },
+    {
+      "date": "2026-08-13",
+      "module": "dashboards",
+      "opens": 60
+    },
+    {
+      "date": "2026-08-13",
+      "module": "chat",
+      "opens": 57
+    },
+    {
+      "date": "2026-08-13",
+      "module": "ai_assistant",
+      "opens": 29
+    },
+    {
+      "date": "2026-08-13",
+      "module": "meeting_protocol",
+      "opens": 17
+    },
+    {
+      "date": "2026-08-13",
+      "module": "cloud",
+      "opens": 13
+    },
+    {
+      "date": "2026-08-13",
+      "module": "sync_translator",
+      "opens": 10
+    },
+    {
+      "date": "2026-08-14",
+      "module": "dashboards",
+      "opens": 69
+    },
+    {
+      "date": "2026-08-14",
+      "module": "chat",
+      "opens": 65
+    },
+    {
+      "date": "2026-08-14",
+      "module": "ai_assistant",
+      "opens": 33
+    },
+    {
+      "date": "2026-08-14",
+      "module": "meeting_protocol",
+      "opens": 22
+    },
+    {
+      "date": "2026-08-14",
+      "module": "cloud",
+      "opens": 19
+    },
+    {
+      "date": "2026-08-14",
+      "module": "sync_translator",
+      "opens": 4
+    },
+    {
+      "date": "2026-08-15",
+      "module": "dashboards",
+      "opens": 3
+    },
+    {
+      "date": "2026-08-15",
+      "module": "chat",
+      "opens": 2
+    },
+    {
+      "date": "2026-08-15",
+      "module": "ai_assistant",
+      "opens": 3
+    },
+    {
+      "date": "2026-08-15",
+      "module": "meeting_protocol",
+      "opens": 1
+    },
+    {
+      "date": "2026-08-15",
+      "module": "cloud",
+      "opens": 1
+    },
+    {
+      "date": "2026-08-15",
+      "module": "sync_translator",
+      "opens": 1
+    },
+    {
+      "date": "2026-08-16",
+      "module": "dashboards",
+      "opens": 2
+    },
+    {
+      "date": "2026-08-16",
+      "module": "chat",
+      "opens": 1
+    },
+    {
+      "date": "2026-08-16",
+      "module": "cloud",
+      "opens": 1
+    },
+    {
+      "date": "2026-08-17",
+      "module": "dashboards",
+      "opens": 79
+    },
+    {
+      "date": "2026-08-17",
+      "module": "chat",
+      "opens": 56
+    },
+    {
+      "date": "2026-08-17",
+      "module": "ai_assistant",
+      "opens": 28
+    },
+    {
+      "date": "2026-08-17",
+      "module": "meeting_protocol",
+      "opens": 26
+    },
+    {
+      "date": "2026-08-17",
+      "module": "cloud",
+      "opens": 17
+    },
+    {
+      "date": "2026-08-17",
+      "module": "sync_translator",
+      "opens": 7
+    },
+    {
+      "date": "2026-08-18",
+      "module": "dashboards",
+      "opens": 31
+    },
+    {
+      "date": "2026-08-18",
+      "module": "chat",
+      "opens": 52
+    },
+    {
+      "date": "2026-08-18",
+      "module": "ai_assistant",
+      "opens": 18
+    },
+    {
+      "date": "2026-08-18",
+      "module": "meeting_protocol",
+      "opens": 10
+    },
+    {
+      "date": "2026-08-18",
+      "module": "cloud",
+      "opens": 13
+    },
+    {
+      "date": "2026-08-18",
+      "module": "sync_translator",
+      "opens": 9
+    },
+    {
+      "date": "2026-08-19",
+      "module": "dashboards",
+      "opens": 43
+    },
+    {
+      "date": "2026-08-19",
+      "module": "chat",
+      "opens": 52
+    },
+    {
+      "date": "2026-08-19",
+      "module": "ai_assistant",
+      "opens": 25
+    },
+    {
+      "date": "2026-08-19",
+      "module": "meeting_protocol",
+      "opens": 16
+    },
+    {
+      "date": "2026-08-19",
+      "module": "cloud",
+      "opens": 11
+    },
+    {
+      "date": "2026-08-19",
+      "module": "sync_translator",
+      "opens": 11
+    },
+    {
+      "date": "2026-08-20",
+      "module": "dashboards",
+      "opens": 50
+    },
+    {
+      "date": "2026-08-20",
+      "module": "chat",
+      "opens": 45
+    },
+    {
+      "date": "2026-08-20",
+      "module": "ai_assistant",
+      "opens": 27
+    },
+    {
+      "date": "2026-08-20",
+      "module": "meeting_protocol",
+      "opens": 17
+    },
+    {
+      "date": "2026-08-20",
+      "module": "cloud",
+      "opens": 14
+    },
+    {
+      "date": "2026-08-20",
+      "module": "sync_translator",
+      "opens": 6
+    },
+    {
+      "date": "2026-08-21",
+      "module": "dashboards",
+      "opens": 53
+    },
+    {
+      "date": "2026-08-21",
+      "module": "chat",
+      "opens": 52
+    },
+    {
+      "date": "2026-08-21",
+      "module": "ai_assistant",
+      "opens": 32
+    },
+    {
+      "date": "2026-08-21",
+      "module": "meeting_protocol",
+      "opens": 13
+    },
+    {
+      "date": "2026-08-21",
+      "module": "cloud",
+      "opens": 11
+    },
+    {
+      "date": "2026-08-21",
+      "module": "sync_translator",
+      "opens": 6
+    },
+    {
+      "date": "2026-08-22",
+      "module": "dashboards",
+      "opens": 4
+    },
+    {
+      "date": "2026-08-22",
+      "module": "chat",
+      "opens": 10
+    },
+    {
+      "date": "2026-08-22",
+      "module": "ai_assistant",
+      "opens": 2
+    },
+    {
+      "date": "2026-08-22",
+      "module": "meeting_protocol",
+      "opens": 1
+    },
+    {
+      "date": "2026-08-22",
+      "module": "cloud",
+      "opens": 4
+    },
+    {
+      "date": "2026-08-22",
+      "module": "sync_translator",
+      "opens": 1
+    },
+    {
+      "date": "2026-08-23",
+      "module": "dashboards",
+      "opens": 1
+    },
+    {
+      "date": "2026-08-23",
+      "module": "chat",
+      "opens": 4
+    },
+    {
+      "date": "2026-08-23",
+      "module": "ai_assistant",
+      "opens": 2
+    },
+    {
+      "date": "2026-08-24",
+      "module": "dashboards",
+      "opens": 45
+    },
+    {
+      "date": "2026-08-24",
+      "module": "chat",
+      "opens": 53
+    },
+    {
+      "date": "2026-08-24",
+      "module": "ai_assistant",
+      "opens": 20
+    },
+    {
+      "date": "2026-08-24",
+      "module": "meeting_protocol",
+      "opens": 14
+    },
+    {
+      "date": "2026-08-24",
+      "module": "cloud",
+      "opens": 20
+    },
+    {
+      "date": "2026-08-24",
+      "module": "sync_translator",
+      "opens": 8
+    },
+    {
+      "date": "2026-08-25",
+      "module": "dashboards",
+      "opens": 52
+    },
+    {
+      "date": "2026-08-25",
+      "module": "chat",
+      "opens": 50
+    },
+    {
+      "date": "2026-08-25",
+      "module": "ai_assistant",
+      "opens": 37
+    },
+    {
+      "date": "2026-08-25",
+      "module": "meeting_protocol",
+      "opens": 20
+    },
+    {
+      "date": "2026-08-25",
+      "module": "cloud",
+      "opens": 8
+    },
+    {
+      "date": "2026-08-25",
+      "module": "sync_translator",
+      "opens": 7
+    },
+    {
+      "date": "2026-08-26",
+      "module": "dashboards",
+      "opens": 59
+    },
+    {
+      "date": "2026-08-26",
+      "module": "chat",
+      "opens": 60
+    },
+    {
+      "date": "2026-08-26",
+      "module": "ai_assistant",
+      "opens": 25
+    },
+    {
+      "date": "2026-08-26",
+      "module": "meeting_protocol",
+      "opens": 24
+    },
+    {
+      "date": "2026-08-26",
+      "module": "cloud",
+      "opens": 23
+    },
+    {
+      "date": "2026-08-26",
+      "module": "sync_translator",
+      "opens": 17
+    },
+    {
+      "date": "2026-08-27",
+      "module": "dashboards",
+      "opens": 50
+    },
+    {
+      "date": "2026-08-27",
+      "module": "chat",
+      "opens": 42
+    },
+    {
+      "date": "2026-08-27",
+      "module": "ai_assistant",
+      "opens": 25
+    },
+    {
+      "date": "2026-08-27",
+      "module": "meeting_protocol",
+      "opens": 22
+    },
+    {
+      "date": "2026-08-27",
+      "module": "cloud",
+      "opens": 14
+    },
+    {
+      "date": "2026-08-27",
+      "module": "sync_translator",
+      "opens": 5
+    },
+    {
+      "date": "2026-08-28",
+      "module": "dashboards",
+      "opens": 59
+    },
+    {
+      "date": "2026-08-28",
+      "module": "chat",
+      "opens": 48
+    },
+    {
+      "date": "2026-08-28",
+      "module": "ai_assistant",
+      "opens": 21
+    },
+    {
+      "date": "2026-08-28",
+      "module": "meeting_protocol",
+      "opens": 17
+    },
+    {
+      "date": "2026-08-28",
+      "module": "cloud",
+      "opens": 15
+    },
+    {
+      "date": "2026-08-28",
+      "module": "sync_translator",
+      "opens": 8
+    },
+    {
+      "date": "2026-08-29",
+      "module": "dashboards",
+      "opens": 7
+    },
+    {
+      "date": "2026-08-29",
+      "module": "chat",
+      "opens": 5
+    },
+    {
+      "date": "2026-08-29",
+      "module": "ai_assistant",
+      "opens": 2
+    },
+    {
+      "date": "2026-08-29",
+      "module": "meeting_protocol",
+      "opens": 2
+    },
+    {
+      "date": "2026-08-29",
+      "module": "cloud",
+      "opens": 1
+    },
+    {
+      "date": "2026-08-29",
+      "module": "sync_translator",
+      "opens": 3
+    },
+    {
+      "date": "2026-08-30",
+      "module": "dashboards",
+      "opens": 3
+    },
+    {
+      "date": "2026-08-30",
+      "module": "chat",
+      "opens": 2
+    },
+    {
+      "date": "2026-08-30",
+      "module": "ai_assistant",
+      "opens": 1
+    },
+    {
+      "date": "2026-08-31",
+      "module": "dashboards",
+      "opens": 31
+    },
+    {
+      "date": "2026-08-31",
+      "module": "chat",
+      "opens": 46
+    },
+    {
+      "date": "2026-08-31",
+      "module": "ai_assistant",
+      "opens": 28
+    },
+    {
+      "date": "2026-08-31",
+      "module": "meeting_protocol",
+      "opens": 17
+    },
+    {
+      "date": "2026-08-31",
+      "module": "cloud",
+      "opens": 16
+    },
+    {
+      "date": "2026-08-31",
+      "module": "sync_translator",
+      "opens": 8
+    },
+    {
+      "date": "2026-09-01",
+      "module": "dashboards",
+      "opens": 56
+    },
+    {
+      "date": "2026-09-01",
+      "module": "chat",
+      "opens": 60
+    },
+    {
+      "date": "2026-09-01",
+      "module": "ai_assistant",
+      "opens": 26
+    },
+    {
+      "date": "2026-09-01",
+      "module": "meeting_protocol",
+      "opens": 28
+    },
+    {
+      "date": "2026-09-01",
+      "module": "cloud",
+      "opens": 17
+    },
+    {
+      "date": "2026-09-01",
+      "module": "sync_translator",
+      "opens": 12
+    },
+    {
+      "date": "2026-09-02",
+      "module": "dashboards",
+      "opens": 48
+    },
+    {
+      "date": "2026-09-02",
+      "module": "chat",
+      "opens": 49
+    },
+    {
+      "date": "2026-09-02",
+      "module": "ai_assistant",
+      "opens": 18
+    },
+    {
+      "date": "2026-09-02",
+      "module": "meeting_protocol",
+      "opens": 19
+    },
+    {
+      "date": "2026-09-02",
+      "module": "cloud",
+      "opens": 18
+    },
+    {
+      "date": "2026-09-02",
+      "module": "sync_translator",
+      "opens": 4
+    },
+    {
+      "date": "2026-09-03",
+      "module": "dashboards",
+      "opens": 44
+    },
+    {
+      "date": "2026-09-03",
+      "module": "chat",
+      "opens": 59
+    },
+    {
+      "date": "2026-09-03",
+      "module": "ai_assistant",
+      "opens": 21
+    },
+    {
+      "date": "2026-09-03",
+      "module": "meeting_protocol",
+      "opens": 17
+    },
+    {
+      "date": "2026-09-03",
+      "module": "cloud",
+      "opens": 13
+    },
+    {
+      "date": "2026-09-03",
+      "module": "sync_translator",
+      "opens": 8
+    },
+    {
+      "date": "2026-09-04",
+      "module": "dashboards",
+      "opens": 49
+    },
+    {
+      "date": "2026-09-04",
+      "module": "chat",
+      "opens": 52
+    },
+    {
+      "date": "2026-09-04",
+      "module": "ai_assistant",
+      "opens": 26
+    },
+    {
+      "date": "2026-09-04",
+      "module": "meeting_protocol",
+      "opens": 17
+    },
+    {
+      "date": "2026-09-04",
+      "module": "cloud",
+      "opens": 14
+    },
+    {
+      "date": "2026-09-04",
+      "module": "sync_translator",
+      "opens": 9
+    },
+    {
+      "date": "2026-09-05",
+      "module": "dashboards",
+      "opens": 6
+    },
+    {
+      "date": "2026-09-05",
+      "module": "chat",
+      "opens": 6
+    },
+    {
+      "date": "2026-09-05",
+      "module": "ai_assistant",
+      "opens": 4
+    },
+    {
+      "date": "2026-09-05",
+      "module": "meeting_protocol",
+      "opens": 1
+    },
+    {
+      "date": "2026-09-05",
+      "module": "cloud",
+      "opens": 3
+    },
+    {
+      "date": "2026-09-05",
+      "module": "sync_translator",
+      "opens": 1
+    },
+    {
+      "date": "2026-09-06",
+      "module": "dashboards",
+      "opens": 3
+    },
+    {
+      "date": "2026-09-06",
+      "module": "chat",
+      "opens": 3
+    },
+    {
+      "date": "2026-09-06",
+      "module": "ai_assistant",
+      "opens": 6
+    },
+    {
+      "date": "2026-09-07",
+      "module": "dashboards",
+      "opens": 39
+    },
+    {
+      "date": "2026-09-07",
+      "module": "chat",
+      "opens": 47
+    },
+    {
+      "date": "2026-09-07",
+      "module": "ai_assistant",
+      "opens": 21
+    },
+    {
+      "date": "2026-09-07",
+      "module": "meeting_protocol",
+      "opens": 23
+    },
+    {
+      "date": "2026-09-07",
+      "module": "cloud",
+      "opens": 16
+    },
+    {
+      "date": "2026-09-07",
+      "module": "sync_translator",
+      "opens": 10
+    },
+    {
+      "date": "2026-09-08",
+      "module": "dashboards",
+      "opens": 56
+    },
+    {
+      "date": "2026-09-08",
+      "module": "chat",
+      "opens": 53
+    },
+    {
+      "date": "2026-09-08",
+      "module": "ai_assistant",
+      "opens": 28
+    },
+    {
+      "date": "2026-09-08",
+      "module": "meeting_protocol",
+      "opens": 22
+    },
+    {
+      "date": "2026-09-08",
+      "module": "cloud",
+      "opens": 20
+    },
+    {
+      "date": "2026-09-08",
+      "module": "sync_translator",
+      "opens": 6
+    },
+    {
+      "date": "2026-09-09",
+      "module": "dashboards",
+      "opens": 60
+    },
+    {
+      "date": "2026-09-09",
+      "module": "chat",
+      "opens": 54
+    },
+    {
+      "date": "2026-09-09",
+      "module": "ai_assistant",
+      "opens": 25
+    },
+    {
+      "date": "2026-09-09",
+      "module": "meeting_protocol",
+      "opens": 21
+    },
+    {
+      "date": "2026-09-09",
+      "module": "cloud",
+      "opens": 19
+    },
+    {
+      "date": "2026-09-09",
+      "module": "sync_translator",
+      "opens": 10
+    },
+    {
+      "date": "2026-09-10",
+      "module": "dashboards",
+      "opens": 57
+    },
+    {
+      "date": "2026-09-10",
+      "module": "chat",
+      "opens": 48
+    },
+    {
+      "date": "2026-09-10",
+      "module": "ai_assistant",
+      "opens": 18
+    },
+    {
+      "date": "2026-09-10",
+      "module": "meeting_protocol",
+      "opens": 15
+    },
+    {
+      "date": "2026-09-10",
+      "module": "cloud",
+      "opens": 16
+    },
+    {
+      "date": "2026-09-10",
+      "module": "sync_translator",
+      "opens": 3
+    },
+    {
+      "date": "2026-09-11",
+      "module": "dashboards",
+      "opens": 59
+    },
+    {
+      "date": "2026-09-11",
+      "module": "chat",
+      "opens": 56
+    },
+    {
+      "date": "2026-09-11",
+      "module": "ai_assistant",
+      "opens": 41
+    },
+    {
+      "date": "2026-09-11",
+      "module": "meeting_protocol",
+      "opens": 21
+    },
+    {
+      "date": "2026-09-11",
+      "module": "cloud",
+      "opens": 18
+    },
+    {
+      "date": "2026-09-11",
+      "module": "sync_translator",
+      "opens": 11
+    },
+    {
+      "date": "2026-09-12",
+      "module": "dashboards",
+      "opens": 1
+    },
+    {
+      "date": "2026-09-12",
+      "module": "chat",
+      "opens": 2
+    },
+    {
+      "date": "2026-09-13",
+      "module": "dashboards",
+      "opens": 1
+    },
+    {
+      "date": "2026-09-13",
+      "module": "ai_assistant",
+      "opens": 1
+    },
+    {
+      "date": "2026-09-13",
+      "module": "meeting_protocol",
+      "opens": 1
+    },
+    {
+      "date": "2026-09-13",
+      "module": "cloud",
+      "opens": 2
+    },
+    {
+      "date": "2026-09-13",
+      "module": "sync_translator",
+      "opens": 2
+    },
+    {
+      "date": "2026-09-14",
+      "module": "dashboards",
+      "opens": 64
+    },
+    {
+      "date": "2026-09-14",
+      "module": "chat",
+      "opens": 56
+    },
+    {
+      "date": "2026-09-14",
+      "module": "ai_assistant",
+      "opens": 36
+    },
+    {
+      "date": "2026-09-14",
+      "module": "meeting_protocol",
+      "opens": 12
+    },
+    {
+      "date": "2026-09-14",
+      "module": "cloud",
+      "opens": 18
+    },
+    {
+      "date": "2026-09-14",
+      "module": "sync_translator",
+      "opens": 8
+    },
+    {
+      "date": "2026-09-15",
+      "module": "dashboards",
+      "opens": 53
+    },
+    {
+      "date": "2026-09-15",
+      "module": "chat",
+      "opens": 45
+    },
+    {
+      "date": "2026-09-15",
+      "module": "ai_assistant",
+      "opens": 9
+    },
+    {
+      "date": "2026-09-15",
+      "module": "ai_reports",
+      "opens": 9
+    },
+    {
+      "date": "2026-09-15",
+      "module": "meeting_protocol",
+      "opens": 16
+    },
+    {
+      "date": "2026-09-15",
+      "module": "cloud",
+      "opens": 17
+    },
+    {
+      "date": "2026-09-15",
+      "module": "sync_translator",
+      "opens": 6
+    },
+    {
+      "date": "2026-09-16",
+      "module": "dashboards",
+      "opens": 52
+    },
+    {
+      "date": "2026-09-16",
+      "module": "chat",
+      "opens": 51
+    },
+    {
+      "date": "2026-09-16",
+      "module": "ai_assistant",
+      "opens": 27
+    },
+    {
+      "date": "2026-09-16",
+      "module": "ai_reports",
+      "opens": 12
+    },
+    {
+      "date": "2026-09-16",
+      "module": "meeting_protocol",
+      "opens": 18
+    },
+    {
+      "date": "2026-09-16",
+      "module": "cloud",
+      "opens": 19
+    },
+    {
+      "date": "2026-09-16",
+      "module": "sync_translator",
+      "opens": 8
+    },
+    {
+      "date": "2026-09-17",
+      "module": "dashboards",
+      "opens": 70
+    },
+    {
+      "date": "2026-09-17",
+      "module": "chat",
+      "opens": 51
+    },
+    {
+      "date": "2026-09-17",
+      "module": "ai_assistant",
+      "opens": 26
+    },
+    {
+      "date": "2026-09-17",
+      "module": "ai_reports",
+      "opens": 10
+    },
+    {
+      "date": "2026-09-17",
+      "module": "meeting_protocol",
+      "opens": 17
+    },
+    {
+      "date": "2026-09-17",
+      "module": "cloud",
+      "opens": 12
+    },
+    {
+      "date": "2026-09-17",
+      "module": "sync_translator",
+      "opens": 4
+    },
+    {
+      "date": "2026-09-18",
+      "module": "dashboards",
+      "opens": 46
+    },
+    {
+      "date": "2026-09-18",
+      "module": "chat",
+      "opens": 33
+    },
+    {
+      "date": "2026-09-18",
+      "module": "ai_assistant",
+      "opens": 17
+    },
+    {
+      "date": "2026-09-18",
+      "module": "ai_reports",
+      "opens": 8
+    },
+    {
+      "date": "2026-09-18",
+      "module": "meeting_protocol",
+      "opens": 29
+    },
+    {
+      "date": "2026-09-18",
+      "module": "cloud",
+      "opens": 15
+    },
+    {
+      "date": "2026-09-18",
+      "module": "sync_translator",
+      "opens": 6
+    },
+    {
+      "date": "2026-09-19",
+      "module": "dashboards",
+      "opens": 6
+    },
+    {
+      "date": "2026-09-19",
+      "module": "chat",
+      "opens": 7
+    },
+    {
+      "date": "2026-09-19",
+      "module": "ai_assistant",
+      "opens": 3
+    },
+    {
+      "date": "2026-09-19",
+      "module": "ai_reports",
+      "opens": 4
+    },
+    {
+      "date": "2026-09-19",
+      "module": "meeting_protocol",
+      "opens": 2
+    },
+    {
+      "date": "2026-09-19",
+      "module": "sync_translator",
+      "opens": 1
+    },
+    {
+      "date": "2026-09-20",
+      "module": "chat",
+      "opens": 1
+    },
+    {
+      "date": "2026-09-20",
+      "module": "ai_assistant",
+      "opens": 1
+    },
+    {
+      "date": "2026-09-20",
+      "module": "meeting_protocol",
+      "opens": 1
+    },
+    {
+      "date": "2026-09-20",
+      "module": "cloud",
+      "opens": 1
+    },
+    {
+      "date": "2026-09-20",
+      "module": "sync_translator",
+      "opens": 2
+    },
+    {
+      "date": "2026-09-21",
+      "module": "dashboards",
+      "opens": 41
+    },
+    {
+      "date": "2026-09-21",
+      "module": "chat",
+      "opens": 51
+    },
+    {
+      "date": "2026-09-21",
+      "module": "ai_assistant",
+      "opens": 29
+    },
+    {
+      "date": "2026-09-21",
+      "module": "ai_reports",
+      "opens": 18
+    },
+    {
+      "date": "2026-09-21",
+      "module": "meeting_protocol",
+      "opens": 28
+    },
+    {
+      "date": "2026-09-21",
+      "module": "cloud",
+      "opens": 10
+    },
+    {
+      "date": "2026-09-21",
+      "module": "sync_translator",
+      "opens": 11
+    },
+    {
+      "date": "2026-09-22",
+      "module": "dashboards",
+      "opens": 41
+    },
+    {
+      "date": "2026-09-22",
+      "module": "chat",
+      "opens": 55
+    },
+    {
+      "date": "2026-09-22",
+      "module": "ai_assistant",
+      "opens": 26
+    },
+    {
+      "date": "2026-09-22",
+      "module": "ai_reports",
+      "opens": 16
+    },
+    {
+      "date": "2026-09-22",
+      "module": "meeting_protocol",
+      "opens": 24
+    },
+    {
+      "date": "2026-09-22",
+      "module": "cloud",
+      "opens": 24
+    },
+    {
+      "date": "2026-09-22",
+      "module": "sync_translator",
+      "opens": 14
+    },
+    {
+      "date": "2026-09-23",
+      "module": "dashboards",
+      "opens": 49
+    },
+    {
+      "date": "2026-09-23",
+      "module": "chat",
+      "opens": 42
+    },
+    {
+      "date": "2026-09-23",
+      "module": "ai_assistant",
+      "opens": 28
+    },
+    {
+      "date": "2026-09-23",
+      "module": "ai_reports",
+      "opens": 10
+    },
+    {
+      "date": "2026-09-23",
+      "module": "meeting_protocol",
+      "opens": 23
+    },
+    {
+      "date": "2026-09-23",
+      "module": "cloud",
+      "opens": 16
+    },
+    {
+      "date": "2026-09-23",
+      "module": "sync_translator",
+      "opens": 10
+    },
+    {
+      "date": "2026-09-24",
+      "module": "dashboards",
+      "opens": 52
+    },
+    {
+      "date": "2026-09-24",
+      "module": "chat",
+      "opens": 56
+    },
+    {
+      "date": "2026-09-24",
+      "module": "ai_assistant",
+      "opens": 15
+    },
+    {
+      "date": "2026-09-24",
+      "module": "ai_reports",
+      "opens": 16
+    },
+    {
+      "date": "2026-09-24",
+      "module": "meeting_protocol",
+      "opens": 10
+    },
+    {
+      "date": "2026-09-24",
+      "module": "cloud",
+      "opens": 20
+    },
+    {
+      "date": "2026-09-24",
+      "module": "sync_translator",
+      "opens": 4
+    },
+    {
+      "date": "2026-09-25",
+      "module": "dashboards",
+      "opens": 50
+    },
+    {
+      "date": "2026-09-25",
+      "module": "chat",
+      "opens": 63
+    },
+    {
+      "date": "2026-09-25",
+      "module": "ai_assistant",
+      "opens": 22
+    },
+    {
+      "date": "2026-09-25",
+      "module": "ai_reports",
+      "opens": 23
+    },
+    {
+      "date": "2026-09-25",
+      "module": "meeting_protocol",
+      "opens": 18
+    },
+    {
+      "date": "2026-09-25",
+      "module": "cloud",
+      "opens": 25
+    },
+    {
+      "date": "2026-09-25",
+      "module": "sync_translator",
+      "opens": 17
+    },
+    {
+      "date": "2026-09-26",
+      "module": "dashboards",
+      "opens": 4
+    },
+    {
+      "date": "2026-09-26",
+      "module": "chat",
+      "opens": 1
+    },
+    {
+      "date": "2026-09-26",
+      "module": "ai_assistant",
+      "opens": 1
+    },
+    {
+      "date": "2026-09-26",
+      "module": "ai_reports",
+      "opens": 1
+    },
+    {
+      "date": "2026-09-26",
+      "module": "meeting_protocol",
+      "opens": 4
+    },
+    {
+      "date": "2026-09-26",
+      "module": "cloud",
+      "opens": 2
+    },
+    {
+      "date": "2026-09-27",
+      "module": "dashboards",
+      "opens": 6
+    },
+    {
+      "date": "2026-09-27",
+      "module": "chat",
+      "opens": 6
+    },
+    {
+      "date": "2026-09-27",
+      "module": "ai_assistant",
+      "opens": 1
+    },
+    {
+      "date": "2026-09-27",
+      "module": "ai_reports",
+      "opens": 4
+    },
+    {
+      "date": "2026-09-27",
+      "module": "meeting_protocol",
+      "opens": 5
+    },
+    {
+      "date": "2026-09-27",
+      "module": "cloud",
+      "opens": 1
+    },
+    {
+      "date": "2026-09-28",
+      "module": "dashboards",
+      "opens": 53
+    },
+    {
+      "date": "2026-09-28",
+      "module": "chat",
+      "opens": 55
+    },
+    {
+      "date": "2026-09-28",
+      "module": "ai_assistant",
+      "opens": 21
+    },
+    {
+      "date": "2026-09-28",
+      "module": "ai_reports",
+      "opens": 17
+    },
+    {
+      "date": "2026-09-28",
+      "module": "meeting_protocol",
+      "opens": 25
+    },
+    {
+      "date": "2026-09-28",
+      "module": "cloud",
+      "opens": 22
+    },
+    {
+      "date": "2026-09-28",
+      "module": "sync_translator",
+      "opens": 13
+    },
+    {
+      "date": "2026-09-29",
+      "module": "dashboards",
+      "opens": 55
+    },
+    {
+      "date": "2026-09-29",
+      "module": "chat",
+      "opens": 47
+    },
+    {
+      "date": "2026-09-29",
+      "module": "ai_assistant",
+      "opens": 29
+    },
+    {
+      "date": "2026-09-29",
+      "module": "ai_reports",
+      "opens": 19
+    },
+    {
+      "date": "2026-09-29",
+      "module": "meeting_protocol",
+      "opens": 20
+    },
+    {
+      "date": "2026-09-29",
+      "module": "cloud",
+      "opens": 10
+    },
+    {
+      "date": "2026-09-29",
+      "module": "sync_translator",
+      "opens": 7
+    },
+    {
+      "date": "2026-09-30",
+      "module": "dashboards",
+      "opens": 48
+    },
+    {
+      "date": "2026-09-30",
+      "module": "chat",
+      "opens": 63
+    },
+    {
+      "date": "2026-09-30",
+      "module": "ai_assistant",
+      "opens": 31
+    },
+    {
+      "date": "2026-09-30",
+      "module": "ai_reports",
+      "opens": 28
+    },
+    {
+      "date": "2026-09-30",
+      "module": "meeting_protocol",
+      "opens": 18
+    },
+    {
+      "date": "2026-09-30",
+      "module": "cloud",
+      "opens": 22
+    },
+    {
+      "date": "2026-09-30",
+      "module": "sync_translator",
+      "opens": 12
+    },
+    {
+      "date": "2026-10-01",
+      "module": "dashboards",
+      "opens": 47
+    },
+    {
+      "date": "2026-10-01",
+      "module": "chat",
+      "opens": 45
+    },
+    {
+      "date": "2026-10-01",
+      "module": "ai_assistant",
+      "opens": 19
+    },
+    {
+      "date": "2026-10-01",
+      "module": "ai_reports",
+      "opens": 24
+    },
+    {
+      "date": "2026-10-01",
+      "module": "meeting_protocol",
+      "opens": 13
+    },
+    {
+      "date": "2026-10-01",
+      "module": "cloud",
+      "opens": 10
+    },
+    {
+      "date": "2026-10-01",
+      "module": "sync_translator",
+      "opens": 12
+    },
+    {
+      "date": "2026-10-02",
+      "module": "dashboards",
+      "opens": 51
+    },
+    {
+      "date": "2026-10-02",
+      "module": "chat",
+      "opens": 52
+    },
+    {
+      "date": "2026-10-02",
+      "module": "ai_assistant",
+      "opens": 32
+    },
+    {
+      "date": "2026-10-02",
+      "module": "ai_reports",
+      "opens": 19
+    },
+    {
+      "date": "2026-10-02",
+      "module": "meeting_protocol",
+      "opens": 19
+    },
+    {
+      "date": "2026-10-02",
+      "module": "cloud",
+      "opens": 24
+    },
+    {
+      "date": "2026-10-02",
+      "module": "sync_translator",
+      "opens": 7
+    },
+    {
+      "date": "2026-10-03",
+      "module": "dashboards",
+      "opens": 1
+    },
+    {
+      "date": "2026-10-03",
+      "module": "chat",
+      "opens": 5
+    },
+    {
+      "date": "2026-10-03",
+      "module": "ai_reports",
+      "opens": 2
+    },
+    {
+      "date": "2026-10-04",
+      "module": "dashboards",
+      "opens": 3
+    },
+    {
+      "date": "2026-10-04",
+      "module": "ai_assistant",
+      "opens": 2
+    },
+    {
+      "date": "2026-10-04",
+      "module": "ai_reports",
+      "opens": 2
+    },
+    {
+      "date": "2026-10-04",
+      "module": "meeting_protocol",
+      "opens": 1
+    },
+    {
+      "date": "2026-10-05",
+      "module": "dashboards",
+      "opens": 56
+    },
+    {
+      "date": "2026-10-05",
+      "module": "chat",
+      "opens": 56
+    },
+    {
+      "date": "2026-10-05",
+      "module": "ai_assistant",
+      "opens": 24
+    },
+    {
+      "date": "2026-10-05",
+      "module": "ai_reports",
+      "opens": 17
+    },
+    {
+      "date": "2026-10-05",
+      "module": "meeting_protocol",
+      "opens": 12
+    },
+    {
+      "date": "2026-10-05",
+      "module": "cloud",
+      "opens": 10
+    },
+    {
+      "date": "2026-10-05",
+      "module": "sync_translator",
+      "opens": 8
+    },
+    {
+      "date": "2026-10-06",
+      "module": "dashboards",
+      "opens": 64
+    },
+    {
+      "date": "2026-10-06",
+      "module": "chat",
+      "opens": 64
+    },
+    {
+      "date": "2026-10-06",
+      "module": "ai_assistant",
+      "opens": 16
+    },
+    {
+      "date": "2026-10-06",
+      "module": "ai_reports",
+      "opens": 29
+    },
+    {
+      "date": "2026-10-06",
+      "module": "meeting_protocol",
+      "opens": 27
+    },
+    {
+      "date": "2026-10-06",
+      "module": "cloud",
+      "opens": 8
+    },
+    {
+      "date": "2026-10-06",
+      "module": "sync_translator",
+      "opens": 10
+    },
+    {
+      "date": "2026-10-07",
+      "module": "dashboards",
+      "opens": 57
+    },
+    {
+      "date": "2026-10-07",
+      "module": "chat",
+      "opens": 54
+    },
+    {
+      "date": "2026-10-07",
+      "module": "ai_assistant",
+      "opens": 28
+    },
+    {
+      "date": "2026-10-07",
+      "module": "ai_reports",
+      "opens": 30
+    },
+    {
+      "date": "2026-10-07",
+      "module": "meeting_protocol",
+      "opens": 22
+    },
+    {
+      "date": "2026-10-07",
+      "module": "cloud",
+      "opens": 15
+    },
+    {
+      "date": "2026-10-07",
+      "module": "sync_translator",
+      "opens": 11
+    },
+    {
+      "date": "2026-10-08",
+      "module": "dashboards",
+      "opens": 55
+    },
+    {
+      "date": "2026-10-08",
+      "module": "chat",
+      "opens": 65
+    },
+    {
+      "date": "2026-10-08",
+      "module": "ai_assistant",
+      "opens": 39
+    },
+    {
+      "date": "2026-10-08",
+      "module": "ai_reports",
+      "opens": 22
+    },
+    {
+      "date": "2026-10-08",
+      "module": "meeting_protocol",
+      "opens": 21
+    },
+    {
+      "date": "2026-10-08",
+      "module": "cloud",
+      "opens": 19
+    },
+    {
+      "date": "2026-10-08",
+      "module": "sync_translator",
+      "opens": 11
+    },
+    {
+      "date": "2026-10-09",
+      "module": "dashboards",
+      "opens": 56
+    },
+    {
+      "date": "2026-10-09",
+      "module": "chat",
+      "opens": 66
+    },
+    {
+      "date": "2026-10-09",
+      "module": "ai_assistant",
+      "opens": 19
+    },
+    {
+      "date": "2026-10-09",
+      "module": "ai_reports",
+      "opens": 29
+    },
+    {
+      "date": "2026-10-09",
+      "module": "meeting_protocol",
+      "opens": 26
+    },
+    {
+      "date": "2026-10-09",
+      "module": "cloud",
+      "opens": 18
+    },
+    {
+      "date": "2026-10-09",
+      "module": "sync_translator",
+      "opens": 9
+    },
+    {
+      "date": "2026-10-10",
+      "module": "dashboards",
+      "opens": 8
+    },
+    {
+      "date": "2026-10-10",
+      "module": "chat",
+      "opens": 5
+    },
+    {
+      "date": "2026-10-10",
+      "module": "ai_assistant",
+      "opens": 1
+    },
+    {
+      "date": "2026-10-10",
+      "module": "ai_reports",
+      "opens": 1
+    },
+    {
+      "date": "2026-10-10",
+      "module": "meeting_protocol",
+      "opens": 2
+    },
+    {
+      "date": "2026-10-10",
+      "module": "cloud",
+      "opens": 3
+    },
+    {
+      "date": "2026-10-10",
+      "module": "sync_translator",
+      "opens": 2
+    },
+    {
+      "date": "2026-10-11",
+      "module": "dashboards",
+      "opens": 7
+    },
+    {
+      "date": "2026-10-11",
+      "module": "chat",
+      "opens": 3
+    },
+    {
+      "date": "2026-10-11",
+      "module": "ai_assistant",
+      "opens": 1
+    },
+    {
+      "date": "2026-10-11",
+      "module": "ai_reports",
+      "opens": 2
+    },
+    {
+      "date": "2026-10-11",
+      "module": "meeting_protocol",
+      "opens": 4
+    },
+    {
+      "date": "2026-10-11",
+      "module": "cloud",
+      "opens": 3
+    },
+    {
+      "date": "2026-10-11",
+      "module": "sync_translator",
+      "opens": 1
+    },
+    {
+      "date": "2026-10-12",
+      "module": "dashboards",
+      "opens": 47
+    },
+    {
+      "date": "2026-10-12",
+      "module": "chat",
+      "opens": 39
+    },
+    {
+      "date": "2026-10-12",
+      "module": "ai_assistant",
+      "opens": 34
+    },
+    {
+      "date": "2026-10-12",
+      "module": "ai_reports",
+      "opens": 23
+    },
+    {
+      "date": "2026-10-12",
+      "module": "meeting_protocol",
+      "opens": 24
+    },
+    {
+      "date": "2026-10-12",
+      "module": "cloud",
+      "opens": 17
+    },
+    {
+      "date": "2026-10-12",
+      "module": "sync_translator",
+      "opens": 5
+    },
+    {
+      "date": "2026-10-13",
+      "module": "dashboards",
+      "opens": 66
+    },
+    {
+      "date": "2026-10-13",
+      "module": "chat",
+      "opens": 59
+    },
+    {
+      "date": "2026-10-13",
+      "module": "ai_assistant",
+      "opens": 27
+    },
+    {
+      "date": "2026-10-13",
+      "module": "ai_reports",
+      "opens": 32
+    },
+    {
+      "date": "2026-10-13",
+      "module": "meeting_protocol",
+      "opens": 20
+    },
+    {
+      "date": "2026-10-13",
+      "module": "cloud",
+      "opens": 19
+    },
+    {
+      "date": "2026-10-13",
+      "module": "sync_translator",
+      "opens": 5
+    },
+    {
+      "date": "2026-10-14",
+      "module": "dashboards",
+      "opens": 51
+    },
+    {
+      "date": "2026-10-14",
+      "module": "chat",
+      "opens": 50
+    },
+    {
+      "date": "2026-10-14",
+      "module": "ai_assistant",
+      "opens": 25
+    },
+    {
+      "date": "2026-10-14",
+      "module": "ai_reports",
+      "opens": 30
+    },
+    {
+      "date": "2026-10-14",
+      "module": "meeting_protocol",
+      "opens": 25
+    },
+    {
+      "date": "2026-10-14",
+      "module": "cloud",
+      "opens": 18
+    },
+    {
+      "date": "2026-10-14",
+      "module": "sync_translator",
+      "opens": 8
+    },
+    {
+      "date": "2026-10-15",
+      "module": "dashboards",
+      "opens": 46
+    },
+    {
+      "date": "2026-10-15",
+      "module": "chat",
+      "opens": 51
+    },
+    {
+      "date": "2026-10-15",
+      "module": "ai_assistant",
+      "opens": 28
+    },
+    {
+      "date": "2026-10-15",
+      "module": "ai_reports",
+      "opens": 33
+    },
+    {
+      "date": "2026-10-15",
+      "module": "meeting_protocol",
+      "opens": 25
+    },
+    {
+      "date": "2026-10-15",
+      "module": "cloud",
+      "opens": 17
+    },
+    {
+      "date": "2026-10-15",
+      "module": "sync_translator",
+      "opens": 4
+    },
+    {
+      "date": "2026-10-16",
+      "module": "dashboards",
+      "opens": 58
+    },
+    {
+      "date": "2026-10-16",
+      "module": "chat",
+      "opens": 47
+    },
+    {
+      "date": "2026-10-16",
+      "module": "ai_assistant",
+      "opens": 25
+    },
+    {
+      "date": "2026-10-16",
+      "module": "ai_reports",
+      "opens": 33
+    },
+    {
+      "date": "2026-10-16",
+      "module": "meeting_protocol",
+      "opens": 14
+    },
+    {
+      "date": "2026-10-16",
+      "module": "cloud",
+      "opens": 21
+    },
+    {
+      "date": "2026-10-16",
+      "module": "sync_translator",
+      "opens": 9
+    },
+    {
+      "date": "2026-10-17",
+      "module": "dashboards",
+      "opens": 5
+    },
+    {
+      "date": "2026-10-17",
+      "module": "chat",
+      "opens": 6
+    },
+    {
+      "date": "2026-10-17",
+      "module": "ai_assistant",
+      "opens": 3
+    },
+    {
+      "date": "2026-10-17",
+      "module": "ai_reports",
+      "opens": 4
+    },
+    {
+      "date": "2026-10-17",
+      "module": "meeting_protocol",
+      "opens": 1
+    },
+    {
+      "date": "2026-10-17",
+      "module": "cloud",
+      "opens": 2
+    },
+    {
+      "date": "2026-10-18",
+      "module": "dashboards",
+      "opens": 5
+    },
+    {
+      "date": "2026-10-18",
+      "module": "chat",
+      "opens": 4
+    },
+    {
+      "date": "2026-10-18",
+      "module": "ai_assistant",
+      "opens": 2
+    },
+    {
+      "date": "2026-10-18",
+      "module": "ai_reports",
+      "opens": 2
+    },
+    {
+      "date": "2026-10-18",
+      "module": "meeting_protocol",
+      "opens": 2
+    },
+    {
+      "date": "2026-10-18",
+      "module": "cloud",
+      "opens": 2
+    },
+    {
+      "date": "2026-10-18",
+      "module": "sync_translator",
+      "opens": 1
+    },
+    {
+      "date": "2026-10-19",
+      "module": "dashboards",
+      "opens": 49
+    },
+    {
+      "date": "2026-10-19",
+      "module": "chat",
+      "opens": 64
+    },
+    {
+      "date": "2026-10-19",
+      "module": "ai_assistant",
+      "opens": 22
+    },
+    {
+      "date": "2026-10-19",
+      "module": "ai_reports",
+      "opens": 31
+    },
+    {
+      "date": "2026-10-19",
+      "module": "meeting_protocol",
+      "opens": 15
+    },
+    {
+      "date": "2026-10-19",
+      "module": "cloud",
+      "opens": 13
+    },
+    {
+      "date": "2026-10-19",
+      "module": "sync_translator",
+      "opens": 11
+    },
+    {
+      "date": "2026-10-20",
+      "module": "dashboards",
+      "opens": 60
+    },
+    {
+      "date": "2026-10-20",
+      "module": "chat",
+      "opens": 63
+    },
+    {
+      "date": "2026-10-20",
+      "module": "ai_assistant",
+      "opens": 23
+    },
+    {
+      "date": "2026-10-20",
+      "module": "ai_reports",
+      "opens": 34
+    },
+    {
+      "date": "2026-10-20",
+      "module": "meeting_protocol",
+      "opens": 13
+    },
+    {
+      "date": "2026-10-20",
+      "module": "cloud",
+      "opens": 15
+    },
+    {
+      "date": "2026-10-20",
+      "module": "sync_translator",
+      "opens": 8
+    },
+    {
+      "date": "2026-10-21",
+      "module": "dashboards",
+      "opens": 69
+    },
+    {
+      "date": "2026-10-21",
+      "module": "chat",
+      "opens": 49
+    },
+    {
+      "date": "2026-10-21",
+      "module": "ai_assistant",
+      "opens": 20
+    },
+    {
+      "date": "2026-10-21",
+      "module": "ai_reports",
+      "opens": 27
+    },
+    {
+      "date": "2026-10-21",
+      "module": "meeting_protocol",
+      "opens": 31
+    },
+    {
+      "date": "2026-10-21",
+      "module": "cloud",
+      "opens": 17
+    },
+    {
+      "date": "2026-10-21",
+      "module": "sync_translator",
+      "opens": 22
+    },
+    {
+      "date": "2026-10-22",
+      "module": "dashboards",
+      "opens": 82
+    },
+    {
+      "date": "2026-10-22",
+      "module": "chat",
+      "opens": 64
+    },
+    {
+      "date": "2026-10-22",
+      "module": "ai_assistant",
+      "opens": 21
+    },
+    {
+      "date": "2026-10-22",
+      "module": "ai_reports",
+      "opens": 21
+    },
+    {
+      "date": "2026-10-22",
+      "module": "meeting_protocol",
+      "opens": 15
+    },
+    {
+      "date": "2026-10-22",
+      "module": "cloud",
+      "opens": 28
+    },
+    {
+      "date": "2026-10-22",
+      "module": "sync_translator",
+      "opens": 8
+    },
+    {
+      "date": "2026-10-23",
+      "module": "dashboards",
+      "opens": 47
+    },
+    {
+      "date": "2026-10-23",
+      "module": "chat",
+      "opens": 55
+    },
+    {
+      "date": "2026-10-23",
+      "module": "ai_assistant",
+      "opens": 17
+    },
+    {
+      "date": "2026-10-23",
+      "module": "ai_reports",
+      "opens": 18
+    },
+    {
+      "date": "2026-10-23",
+      "module": "meeting_protocol",
+      "opens": 17
+    },
+    {
+      "date": "2026-10-23",
+      "module": "cloud",
+      "opens": 11
+    },
+    {
+      "date": "2026-10-23",
+      "module": "sync_translator",
+      "opens": 5
+    },
+    {
+      "date": "2026-10-24",
+      "module": "dashboards",
+      "opens": 7
+    },
+    {
+      "date": "2026-10-24",
+      "module": "chat",
+      "opens": 3
+    },
+    {
+      "date": "2026-10-24",
+      "module": "ai_assistant",
+      "opens": 2
+    },
+    {
+      "date": "2026-10-24",
+      "module": "ai_reports",
+      "opens": 3
+    },
+    {
+      "date": "2026-10-24",
+      "module": "meeting_protocol",
+      "opens": 2
+    },
+    {
+      "date": "2026-10-24",
+      "module": "sync_translator",
+      "opens": 1
+    },
+    {
+      "date": "2026-10-25",
+      "module": "dashboards",
+      "opens": 2
+    },
+    {
+      "date": "2026-10-25",
+      "module": "chat",
+      "opens": 2
+    },
+    {
+      "date": "2026-10-25",
+      "module": "ai_assistant",
+      "opens": 4
+    },
+    {
+      "date": "2026-10-25",
+      "module": "ai_reports",
+      "opens": 2
+    },
+    {
+      "date": "2026-10-25",
+      "module": "cloud",
+      "opens": 3
+    },
+    {
+      "date": "2026-10-26",
+      "module": "dashboards",
+      "opens": 63
+    },
+    {
+      "date": "2026-10-26",
+      "module": "chat",
+      "opens": 61
+    },
+    {
+      "date": "2026-10-26",
+      "module": "ai_assistant",
+      "opens": 26
+    },
+    {
+      "date": "2026-10-26",
+      "module": "ai_reports",
+      "opens": 36
+    },
+    {
+      "date": "2026-10-26",
+      "module": "meeting_protocol",
+      "opens": 19
+    },
+    {
+      "date": "2026-10-26",
+      "module": "cloud",
+      "opens": 9
+    },
+    {
+      "date": "2026-10-26",
+      "module": "sync_translator",
+      "opens": 4
+    },
+    {
+      "date": "2026-10-27",
+      "module": "dashboards",
+      "opens": 61
+    },
+    {
+      "date": "2026-10-27",
+      "module": "chat",
+      "opens": 46
+    },
+    {
+      "date": "2026-10-27",
+      "module": "ai_assistant",
+      "opens": 25
+    },
+    {
+      "date": "2026-10-27",
+      "module": "ai_reports",
+      "opens": 33
+    },
+    {
+      "date": "2026-10-27",
+      "module": "meeting_protocol",
+      "opens": 21
+    },
+    {
+      "date": "2026-10-27",
+      "module": "cloud",
+      "opens": 13
+    },
+    {
+      "date": "2026-10-27",
+      "module": "sync_translator",
+      "opens": 8
+    },
+    {
+      "date": "2026-10-28",
+      "module": "dashboards",
+      "opens": 65
+    },
+    {
+      "date": "2026-10-28",
+      "module": "chat",
+      "opens": 49
+    },
+    {
+      "date": "2026-10-28",
+      "module": "ai_assistant",
+      "opens": 36
+    },
+    {
+      "date": "2026-10-28",
+      "module": "ai_reports",
+      "opens": 28
+    },
+    {
+      "date": "2026-10-28",
+      "module": "meeting_protocol",
+      "opens": 22
+    },
+    {
+      "date": "2026-10-28",
+      "module": "cloud",
+      "opens": 19
+    },
+    {
+      "date": "2026-10-28",
+      "module": "sync_translator",
+      "opens": 3
+    },
+    {
+      "date": "2026-10-29",
+      "module": "dashboards",
+      "opens": 60
+    },
+    {
+      "date": "2026-10-29",
+      "module": "chat",
+      "opens": 61
+    },
+    {
+      "date": "2026-10-29",
+      "module": "ai_assistant",
+      "opens": 20
+    },
+    {
+      "date": "2026-10-29",
+      "module": "ai_reports",
+      "opens": 34
+    },
+    {
+      "date": "2026-10-29",
+      "module": "meeting_protocol",
+      "opens": 23
+    },
+    {
+      "date": "2026-10-29",
+      "module": "cloud",
+      "opens": 13
+    },
+    {
+      "date": "2026-10-29",
+      "module": "sync_translator",
+      "opens": 13
+    },
+    {
+      "date": "2026-10-30",
+      "module": "dashboards",
+      "opens": 68
+    },
+    {
+      "date": "2026-10-30",
+      "module": "chat",
+      "opens": 51
+    },
+    {
+      "date": "2026-10-30",
+      "module": "ai_assistant",
+      "opens": 31
+    },
+    {
+      "date": "2026-10-30",
+      "module": "ai_reports",
+      "opens": 31
+    },
+    {
+      "date": "2026-10-30",
+      "module": "meeting_protocol",
+      "opens": 16
+    },
+    {
+      "date": "2026-10-30",
+      "module": "cloud",
+      "opens": 18
+    },
+    {
+      "date": "2026-10-30",
+      "module": "sync_translator",
+      "opens": 8
+    },
+    {
+      "date": "2026-10-31",
+      "module": "dashboards",
+      "opens": 2
+    },
+    {
+      "date": "2026-10-31",
+      "module": "chat",
+      "opens": 5
+    },
+    {
+      "date": "2026-10-31",
+      "module": "meeting_protocol",
+      "opens": 1
+    }
+  ],
+  "departments": [
+    {
+      "name": "Аппарат акима",
+      "registeredUsers": 28,
+      "activeUsers": 28
+    },
+    {
+      "name": "Управление цифровизации",
+      "registeredUsers": 22,
+      "activeUsers": 22
+    },
+    {
+      "name": "Управление экономики",
+      "registeredUsers": 30,
+      "activeUsers": 30
+    },
+    {
+      "name": "Управление финансов",
+      "registeredUsers": 32,
+      "activeUsers": 32
+    },
+    {
+      "name": "Управление образования",
+      "registeredUsers": 34,
+      "activeUsers": 34
+    },
+    {
+      "name": "Управление здравоохранения",
+      "registeredUsers": 32,
+      "activeUsers": 32
+    },
+    {
+      "name": "Управление сельского хозяйства",
+      "registeredUsers": 32,
+      "activeUsers": 32
+    },
+    {
+      "name": "Управление строительства",
+      "registeredUsers": 30,
+      "activeUsers": 11
+    }
+  ],
+  "hourly": [
+    {
+      "hour": 0,
+      "events": 0
+    },
+    {
+      "hour": 1,
+      "events": 0
+    },
+    {
+      "hour": 2,
+      "events": 0
+    },
+    {
+      "hour": 3,
+      "events": 0
+    },
+    {
+      "hour": 4,
+      "events": 0
+    },
+    {
+      "hour": 5,
+      "events": 0
+    },
+    {
+      "hour": 6,
+      "events": 0
+    },
+    {
+      "hour": 7,
+      "events": 0
+    },
+    {
+      "hour": 8,
+      "events": 1164
+    },
+    {
+      "hour": 9,
+      "events": 3792
+    },
+    {
+      "hour": 10,
+      "events": 7242
+    },
+    {
+      "hour": 11,
+      "events": 6861
+    },
+    {
+      "hour": 12,
+      "events": 3737
+    },
+    {
+      "hour": 13,
+      "events": 2210
+    },
+    {
+      "hour": 14,
+      "events": 4337
+    },
+    {
+      "hour": 15,
+      "events": 6292
+    },
+    {
+      "hour": 16,
+      "events": 5735
+    },
+    {
+      "hour": 17,
+      "events": 3254
+    },
+    {
+      "hour": 18,
+      "events": 1739
+    },
+    {
+      "hour": 19,
+      "events": 697
+    },
+    {
+      "hour": 20,
+      "events": 80
+    },
+    {
+      "hour": 21,
+      "events": 0
+    },
+    {
+      "hour": 22,
+      "events": 0
+    },
+    {
+      "hour": 23,
+      "events": 0
+    }
+  ]
+}
