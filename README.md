@@ -65,6 +65,6 @@ python scripts/draw_process_diagram.py; python scripts/build_deliverable.py; pyt
 Первый скрипт создаёт `docs/process.bpmn` и `docs/process-diagram.png`, второй — `docx` и `html`, третий — `pdf`. Схему BPMN можно открыть и в https://demo.bpmn.io или Camunda Modeler.
 
 ## Ссылки
-
+- Figma: https://www.figma.com/design/9Ggjg1s30tS2V9HMHhyysn/Albina-work?node-id=0-1&t=UmhDKPldTZzgKkm1-1
 - Макеты Figma v2: файл [`docs/figma/kontur-v2.fig`](docs/figma/kontur-v2.fig) (открыть в Figma через File → Import), картинки экранов — [`docs/figma/png/`](docs/figma/png/), описание — [`docs/figma/README.md`](docs/figma/README.md)
 - Доска Trello: https://trello.com/b/vnXVrfBk
