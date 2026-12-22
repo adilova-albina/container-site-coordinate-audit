@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="375" height="812" viewBox="0 0 375 812"><defs><linearGradient id="mg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#14b8a6"/><stop offset="1" stop-color="#063b35"/></linearGradient><linearGradient id="mh" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0f766e"/><stop offset="1" stop-color="#06251f"/></linearGradient><linearGradient id="mph" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#94a89a"/><stop offset="1" stop-color="#47574f"/></linearGradient></defs>
+<g id="04 · Обходчик · Не нашли / проблема" transform="translate(0 0)">
+<rect x="0" y="0" width="375" height="812" fill="#eef2f0"/>
+<rect x="16" y="14" width="36" height="36" rx="12" fill="url(#mg)"/>
+<text x="34" y="38" font-family="Manrope" font-size="16" font-weight="800" fill="#ffffff" text-anchor="middle">К</text>
+<rect x="110" y="14" width="190" height="36" rx="12" fill="#ffffff" stroke="#e3e9e6" stroke-width="1"/>
+<rect x="114" y="18" width="92" height="28" rx="9" fill="#0b1f1a"/>
+<text x="160" y="37" font-family="Inter" font-size="12.5" font-weight="600" fill="#ffffff" text-anchor="middle">Обходчик</text>
+<text x="253" y="37" font-family="Inter" font-size="12.5" font-weight="600" fill="#3b4f49" text-anchor="middle">Оператор</text>
+<rect x="311" y="14" width="48" height="36" rx="12" fill="#ffffff" stroke="#e3e9e6" stroke-width="1"/>
+<text x="335" y="37" font-family="Inter" font-size="12" font-weight="700" fill="#3b4f49" text-anchor="middle">CSV</text>
+<rect x="0" y="0" width="375" height="812" rx="0" fill="#0b1f1a" fill-opacity="0.45"/>
+<rect x="0" y="150" width="375" height="692" rx="24" fill="#ffffff"/>
+<rect x="167.5" y="158" width="40" height="4" rx="2" fill="#e3e9e6"/>
+<text x="16" y="190" font-family="Manrope" font-size="18" font-weight="800" fill="#0b1f1a" text-anchor="start">Не нашли площадку P-000014</text>
+<text x="16" y="210" font-family="Inter" font-size="12.5" font-weight="400" fill="#74867f" text-anchor="start">Оператор проверит и решит, что делать с точкой</text>
+<rect x="16" y="226" width="343" height="42" rx="12" fill="#ffffff" stroke="#e3e9e6" stroke-width="1"/>
+<circle cx="36" cy="247" r="8" fill="#ffffff" stroke="#e3e9e6" stroke-width="2"/>
+<text x="54" y="252" font-family="Inter" font-size="13.5" font-weight="500" fill="#0b1f1a" text-anchor="start">Нет контейнеров по адресу</text>
+<rect x="16" y="276" width="343" height="42" rx="12" fill="#e5484d" fill-opacity="0.07" stroke="#e5484d" stroke-width="1"/>
+<circle cx="36" cy="297" r="8" fill="#ffffff" stroke="#e5484d" stroke-width="2"/>
+<circle cx="36" cy="297" r="4" fill="#e5484d"/>
+<text x="54" y="302" font-family="Inter" font-size="13.5" font-weight="600" fill="#0b1f1a" text-anchor="start">Адрес не совпадает</text>
+<rect x="16" y="326" width="343" height="42" rx="12" fill="#ffffff" stroke="#e3e9e6" stroke-width="1"/>
+<circle cx="36" cy="347" r="8" fill="#ffffff" stroke="#e3e9e6" stroke-width="2"/>
+<text x="54" y="352" font-family="Inter" font-size="13.5" font-weight="500" fill="#0b1f1a" text-anchor="start">Нет доступа (шлагбаум, двор)</text>
+<rect x="16" y="376" width="343" height="42" rx="12" fill="#ffffff" stroke="#e3e9e6" stroke-width="1"/>
+<circle cx="36" cy="397" r="8" fill="#ffffff" stroke="#e3e9e6" stroke-width="2"/>
+<text x="54" y="402" font-family="Inter" font-size="13.5" font-weight="500" fill="#0b1f1a" text-anchor="start">Площадка перенесена</text>
+<rect x="16" y="426" width="343" height="42" rx="12" fill="#ffffff" stroke="#e3e9e6" stroke-width="1"/>
+<circle cx="36" cy="447" r="8" fill="#ffffff" stroke="#e3e9e6" stroke-width="2"/>
+<text x="54" y="452" font-family="Inter" font-size="13.5" font-weight="500" fill="#0b1f1a" text-anchor="start">Контейнеры другого перевозчика</text>
+<rect x="16" y="476" width="343" height="42" rx="12" fill="#ffffff" stroke="#e3e9e6" stroke-width="1"/>
+<circle cx="36" cy="497" r="8" fill="#ffffff" stroke="#e3e9e6" stroke-width="2"/>
+<text x="54" y="502" font-family="Inter" font-size="13.5" font-weight="500" fill="#0b1f1a" text-anchor="start">Другое</text>
+<text x="16" y="548" font-family="Inter" font-size="13" font-weight="600" fill="#0b1f1a" text-anchor="start">Что не так</text>
+<rect x="16" y="558" width="343" height="70" rx="12" fill="#ffffff" stroke="#e3e9e6" stroke-width="1"/>
+<text x="28" y="582" font-family="Inter" font-size="13" font-weight="400" fill="#0b1f1a" text-anchor="start">Дом 63 снесён, контейнеры у дома 65 —</text>
+<text x="28" y="600" font-family="Inter" font-size="13" font-weight="400" fill="#0b1f1a" text-anchor="start">может, это они?</text>
+<text x="16" y="648" font-family="Inter" font-size="11.5" font-weight="400" fill="#74867f" text-anchor="start">Описание обязательно, от 5 символов. Точка уйдёт</text>
+<text x="16" y="664" font-family="Inter" font-size="11.5" font-weight="400" fill="#74867f" text-anchor="start">оператору во вкладку «Проблемы».</text>
+<rect x="16" y="740" width="112" height="48" rx="14" fill="#ffffff" stroke="#e3e9e6" stroke-width="1"/>
+<text x="72.0" y="769.0" font-family="Inter" font-size="15" font-weight="600" fill="#0b1f1a" text-anchor="middle">Отмена</text>
+<rect x="136" y="740" width="223" height="48" rx="14" fill="#e5484d"/>
+<text x="247.5" y="769.0" font-family="Inter" font-size="15" font-weight="600" fill="#ffffff" text-anchor="middle">Сообщить оператору</text>
+</g>
+</svg>

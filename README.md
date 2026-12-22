@@ -66,5 +66,5 @@ python scripts/draw_process_diagram.py; python scripts/build_deliverable.py; pyt
 
 ## Ссылки
 
-- Макеты Figma (375 px и 1440 px): https://www.figma.com/design/IaARc6u5LKA95LFAbAVzCq
+- Макеты Figma v2: файл [`docs/figma/kontur-v2.fig`](docs/figma/kontur-v2.fig) (открыть в Figma через File → Import), картинки экранов — [`docs/figma/png/`](docs/figma/png/), описание — [`docs/figma/README.md`](docs/figma/README.md)
 - Доска Trello: https://trello.com/b/vnXVrfBk

@@ -1,0 +1,425 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2195" height="2080" viewBox="0 0 2195 2080"><defs><linearGradient id="mg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#14b8a6"/><stop offset="1" stop-color="#063b35"/></linearGradient><linearGradient id="mh" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0f766e"/><stop offset="1" stop-color="#06251f"/></linearGradient><linearGradient id="mph" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#94a89a"/><stop offset="1" stop-color="#47574f"/></linearGradient></defs>
+<g id="01 · Обходчик · Маршрут" transform="translate(0 0)">
+<rect x="0" y="0" width="375" height="812" fill="#eef2f0"/>
+<rect x="16" y="14" width="36" height="36" rx="12" fill="url(#mg)"/>
+<text x="34" y="38" font-family="Manrope" font-size="16" font-weight="800" fill="#ffffff" text-anchor="middle">К</text>
+<rect x="110" y="14" width="190" height="36" rx="12" fill="#ffffff" stroke="#e3e9e6" stroke-width="1"/>
+<rect x="114" y="18" width="92" height="28" rx="9" fill="#0b1f1a"/>
+<text x="160" y="37" font-family="Inter" font-size="12.5" font-weight="600" fill="#ffffff" text-anchor="middle">Обходчик</text>
+<text x="253" y="37" font-family="Inter" font-size="12.5" font-weight="600" fill="#3b4f49" text-anchor="middle">Оператор</text>
+<rect x="311" y="14" width="48" height="36" rx="12" fill="#ffffff" stroke="#e3e9e6" stroke-width="1"/>
+<text x="335" y="37" font-family="Inter" font-size="12" font-weight="700" fill="#3b4f49" text-anchor="middle">CSV</text>
+<rect x="16" y="64" width="343" height="124" rx="22" fill="url(#mh)"/>
+<circle cx="72" cy="126" r="38" fill="none" stroke="#ffffff" stroke-opacity="0.15" stroke-width="8"/>
+<circle cx="72" cy="126" r="38" fill="none" stroke="#14b8a6" stroke-width="8" stroke-dasharray="36 203" transform="rotate(-90 72 126)" stroke-linecap="round"/>
+<text x="72" y="132" font-family="Manrope" font-size="17" font-weight="800" fill="#ffffff" text-anchor="middle">15%</text>
+<text x="128" y="104" font-family="Inter" font-size="10.5" font-weight="700" fill="#7fd1c2" text-anchor="start">ЗОНА ЮГ · СЕГОДНЯ</text>
+<text x="128" y="128" font-family="Manrope" font-size="19" font-weight="800" fill="#ffffff" text-anchor="start">9 из 60 площадок</text>
+<text x="128" y="148" font-family="Inter" font-size="13" font-weight="400" fill="#a7d8cf" text-anchor="start">уже в реестре с точкой</text>
+<text x="128" y="168" font-family="Inter" font-size="12" font-weight="600" fill="#a7d8cf" text-anchor="start">Осталось объехать: 51</text>
+<rect x="16" y="200" width="109" height="62" rx="16" fill="#ffffff" stroke="#e3e9e6" stroke-width="1"/>
+<text x="28" y="222" font-family="Inter" font-size="11" font-weight="500" fill="#74867f" text-anchor="start">Без точки</text>
+<text x="28" y="248" font-family="Manrope" font-size="20" font-weight="800" fill="#f59e0b" text-anchor="start">14</text>
+<rect x="133" y="200" width="109" height="62" rx="16" fill="#ffffff" stroke="#e3e9e6" stroke-width="1"/>
+<text x="145" y="222" font-family="Inter" font-size="11" font-weight="500" fill="#74867f" text-anchor="start">Неточные</text>
+<text x="145" y="248" font-family="Manrope" font-size="20" font-weight="800" fill="#3b82f6" text-anchor="start">30</text>
+<rect x="250" y="200" width="109" height="62" rx="16" fill="#ffffff" stroke="#e3e9e6" stroke-width="1"/>
+<text x="262" y="222" font-family="Inter" font-size="11" font-weight="500" fill="#74867f" text-anchor="start">Ждут оператора</text>
+<text x="262" y="248" font-family="Manrope" font-size="20" font-weight="800" fill="#8b5cf6" text-anchor="start">1</text>
+<rect x="16" y="274" width="343" height="44" rx="14" fill="#ffffff" stroke="#e3e9e6" stroke-width="1"/>
+<text x="32" y="301" font-family="Inter" font-size="15" font-weight="600" fill="#74867f" text-anchor="start">⌕</text>
+<text x="52" y="301" font-family="Inter" font-size="14" font-weight="400" fill="#74867f" text-anchor="start">Номер площадки или адрес</text>
+<rect x="16" y="330" width="56.400000000000006" height="30" rx="15" fill="#0b1f1a"/>
+<text x="44.2" y="350" font-family="Inter" font-size="12" font-weight="600" fill="#ffffff" text-anchor="middle">Все 60</text>
+<rect x="78.4" y="330" width="94.80000000000001" height="30" rx="15" fill="#ffffff" stroke="#e3e9e6" stroke-width="1"/>
+<text x="125.80000000000001" y="350" font-family="Inter" font-size="12" font-weight="600" fill="#3b4f49" text-anchor="middle">Без точки 14</text>
+<rect x="179.20000000000002" y="330" width="62.800000000000004" height="30" rx="15" fill="#ffffff" stroke="#e3e9e6" stroke-width="1"/>
+<text x="210.60000000000002" y="350" font-family="Inter" font-size="12" font-weight="600" fill="#3b4f49" text-anchor="middle">Общие 6</text>
+<rect x="248.00000000000003" y="330" width="88.4" height="30" rx="15" fill="#ffffff" stroke="#e3e9e6" stroke-width="1"/>
+<text x="292.20000000000005" y="350" font-family="Inter" font-size="12" font-weight="600" fill="#3b4f49" text-anchor="middle">Неточные 30</text>
+<rect x="16" y="372" width="343" height="36" rx="12" fill="#ffffff" stroke="#e3e9e6" stroke-width="1"/>
+<rect x="20" y="376" width="166" height="28" rx="9" fill="#0f766e" fill-opacity="0.12"/>
+<text x="103" y="395" font-family="Inter" font-size="12.5" font-weight="600" fill="#0f766e" text-anchor="middle">По маршруту</text>
+<text x="272" y="395" font-family="Inter" font-size="12.5" font-weight="600" fill="#3b4f49" text-anchor="middle">Ближайшие</text>
+<rect x="16" y="420" width="343" height="70" rx="16" fill="#ffffff" stroke="#e3e9e6" stroke-width="1"/>
+<rect x="28" y="439" width="32" height="32" rx="10" fill="#eef2f0"/>
+<text x="44" y="460" font-family="Inter" font-size="13" font-weight="700" fill="#3b4f49" text-anchor="middle">1</text>
+<text x="72" y="450" font-family="Inter" font-size="13.5" font-weight="600" fill="#0b1f1a" text-anchor="start">P-000059 · мкр. Демо-2, 2</text>
+<circle cx="77" cy="466" r="4" fill="#e5484d"/>
+<text x="86" y="470" font-family="Inter" font-size="11.5" font-weight="500" fill="#e5484d" text-anchor="start">Общая точка с P-000060</text>
+<rect x="16" y="498" width="343" height="70" rx="16" fill="#ffffff" stroke="#e3e9e6" stroke-width="1"/>
+<rect x="28" y="517" width="32" height="32" rx="10" fill="#eef2f0"/>
+<text x="44" y="538" font-family="Inter" font-size="13" font-weight="700" fill="#3b4f49" text-anchor="middle">2</text>
+<text x="72" y="528" font-family="Inter" font-size="13.5" font-weight="600" fill="#0b1f1a" text-anchor="start">P-000007 · ул. Примерная, 14</text>
+<circle cx="77" cy="544" r="4" fill="#f59e0b"/>
+<text x="86" y="548" font-family="Inter" font-size="11.5" font-weight="500" fill="#f59e0b" text-anchor="start">Нет координат · каждый день</text>
+<rect x="16" y="576" width="343" height="70" rx="16" fill="#ffffff" stroke="#e3e9e6" stroke-width="1"/>
+<rect x="28" y="595" width="32" height="32" rx="10" fill="#eef2f0"/>
+<text x="44" y="616" font-family="Inter" font-size="13" font-weight="700" fill="#3b4f49" text-anchor="middle">3</text>
+<text x="72" y="606" font-family="Inter" font-size="13.5" font-weight="600" fill="#0b1f1a" text-anchor="start">P-000031 · пр. Учебный, 8</text>
+<circle cx="77" cy="622" r="4" fill="#d6409f"/>
+<text x="86" y="626" font-family="Inter" font-size="11.5" font-weight="500" fill="#d6409f" text-anchor="start">Повторный выезд · фото нечёткое</text>
+<rect x="16" y="654" width="343" height="70" rx="16" fill="#ffffff" stroke="#e3e9e6" stroke-width="1"/>
+<rect x="28" y="673" width="32" height="32" rx="10" fill="#eef2f0"/>
+<text x="44" y="694" font-family="Inter" font-size="13" font-weight="700" fill="#3b4f49" text-anchor="middle">4</text>
+<text x="72" y="684" font-family="Inter" font-size="13.5" font-weight="600" fill="#0b1f1a" text-anchor="start">P-000014 · мкр. Демо-1, 63</text>
+<circle cx="77" cy="700" r="4" fill="#f59e0b"/>
+<text x="86" y="704" font-family="Inter" font-size="11.5" font-weight="500" fill="#f59e0b" text-anchor="start">Нет координат · 1 раз в день</text>
+<rect x="0" y="740" width="375" height="72" rx="0" fill="#ffffff" stroke="#e3e9e6" stroke-width="1"/>
+<rect x="48" y="750" width="92" height="30" rx="15" fill="#0f766e" fill-opacity="0.12"/>
+<text x="94" y="771" font-family="Inter" font-size="15" font-weight="600" fill="#0f766e" text-anchor="middle">☰</text>
+<text x="94" y="798" font-family="Inter" font-size="11.5" font-weight="600" fill="#0f766e" text-anchor="middle">Маршрут</text>
+<text x="214" y="771" font-family="Inter" font-size="15" font-weight="600" fill="#74867f" text-anchor="middle">◎</text>
+<text x="214" y="798" font-family="Inter" font-size="11.5" font-weight="600" fill="#74867f" text-anchor="middle">Карта</text>
+<circle cx="318" cy="722" r="30" fill="#0f766e"/>
+<text x="318" y="732" font-family="Inter" font-size="30" font-weight="500" fill="#ffffff" text-anchor="middle">+</text>
+</g>
+<g id="02 · Обходчик · Карта" transform="translate(455 0)">
+<rect x="0" y="0" width="375" height="812" fill="#eef2f0"/>
+<rect id="Карта (подложка OSM)" x="0" y="0" width="375" height="740" rx="0" fill="#edf0e8"/>
+<rect x="0" y="180" width="375" height="16" rx="0" fill="#ffffff"/>
+<rect x="0" y="420" width="375" height="20" rx="0" fill="#ffffff"/>
+<rect x="0" y="610" width="375" height="12" rx="0" fill="#ffffff"/>
+<rect x="90" y="0" width="14" height="740" rx="0" fill="#ffffff"/>
+<rect x="240" y="0" width="20" height="740" rx="0" fill="#ffffff"/>
+<rect x="0" y="300" width="375" height="7" rx="0" fill="#ffffff"/>
+<rect x="270" y="470" width="90" height="110" rx="14" fill="#cce6c7"/>
+<rect x="120" y="220" width="100" height="60" rx="8" fill="#e2e5dd"/>
+<rect x="16" y="14" width="36" height="36" rx="12" fill="url(#mg)"/>
+<text x="34" y="38" font-family="Manrope" font-size="16" font-weight="800" fill="#ffffff" text-anchor="middle">К</text>
+<rect x="110" y="14" width="190" height="36" rx="12" fill="#ffffff" stroke="#e3e9e6" stroke-width="1"/>
+<rect x="114" y="18" width="92" height="28" rx="9" fill="#0b1f1a"/>
+<text x="160" y="37" font-family="Inter" font-size="12.5" font-weight="600" fill="#ffffff" text-anchor="middle">Обходчик</text>
+<text x="253" y="37" font-family="Inter" font-size="12.5" font-weight="600" fill="#3b4f49" text-anchor="middle">Оператор</text>
+<rect x="311" y="14" width="48" height="36" rx="12" fill="#ffffff" stroke="#e3e9e6" stroke-width="1"/>
+<text x="335" y="37" font-family="Inter" font-size="12" font-weight="700" fill="#3b4f49" text-anchor="middle">CSV</text>
+<rect x="16" y="64" width="343" height="40" rx="12" fill="#ffffff" stroke="#e3e9e6" stroke-width="1"/>
+<text x="30" y="89" font-family="Inter" font-size="12.5" font-weight="600" fill="#3b4f49" text-anchor="start">Зона Юг · 12 площадок · ваш маршрут</text>
+<path d="M60 169C60 169 73 154.5 73 145A13 13 0 0 0 47 145C47 154.5 60 169 60 169Z" fill="#e5484d" stroke="#fff" stroke-width="2.5"/>
+<text x="60" y="149" font-family="Inter" font-size="11" font-weight="700" fill="#ffffff" text-anchor="middle">1</text>
+<path d="M170 369C170 369 183 354.5 183 345A13 13 0 0 0 157 345C157 354.5 170 369 170 369Z" fill="#f59e0b" stroke="#fff" stroke-width="2.5"/>
+<text x="170" y="349" font-family="Inter" font-size="11" font-weight="700" fill="#ffffff" text-anchor="middle">2</text>
+<path d="M300 249C300 249 313 234.5 313 225A13 13 0 0 0 287 225C287 234.5 300 249 300 249Z" fill="#d6409f" stroke="#fff" stroke-width="2.5"/>
+<text x="300" y="229" font-family="Inter" font-size="11" font-weight="700" fill="#ffffff" text-anchor="middle">3</text>
+<path d="M70 509C70 509 83 494.5 83 485A13 13 0 0 0 57 485C57 494.5 70 509 70 509Z" fill="#f59e0b" stroke="#fff" stroke-width="2.5"/>
+<text x="70" y="489" font-family="Inter" font-size="11" font-weight="700" fill="#ffffff" text-anchor="middle">4</text>
+<path d="M200 579C200 579 213 564.5 213 555A13 13 0 0 0 187 555C187 564.5 200 579 200 579Z" fill="#3b82f6" stroke="#fff" stroke-width="2.5"/>
+<text x="200" y="559" font-family="Inter" font-size="11" font-weight="700" fill="#ffffff" text-anchor="middle">5</text>
+<path d="M320 419C320 419 333 404.5 333 395A13 13 0 0 0 307 395C307 404.5 320 419 320 419Z" fill="#12a150" stroke="#fff" stroke-width="2.5"/>
+<path d="M130 599C130 599 143 584.5 143 575A13 13 0 0 0 117 575C117 584.5 130 599 130 599Z" fill="#8b5cf6" stroke="#fff" stroke-width="2.5"/>
+<circle cx="160" cy="420" r="34" fill="#3b82f6" fill-opacity="0.14"/>
+<circle cx="160" cy="420" r="8" fill="#3b82f6" stroke="#ffffff" stroke-width="3"/>
+<rect x="16" y="620" width="343" height="72" rx="16" fill="#ffffff" stroke="#e3e9e6" stroke-width="1"/>
+<circle cx="35" cy="646" r="5" fill="#e5484d"/>
+<text x="45" y="650" font-family="Inter" font-size="11" font-weight="600" fill="#3b4f49" text-anchor="start">Общая точка</text>
+<circle cx="132.3" cy="646" r="5" fill="#f59e0b"/>
+<text x="142.3" y="650" font-family="Inter" font-size="11" font-weight="600" fill="#3b4f49" text-anchor="start">Нет координат</text>
+<circle cx="242.2" cy="646" r="5" fill="#3b82f6"/>
+<text x="252.2" y="650" font-family="Inter" font-size="11" font-weight="600" fill="#3b4f49" text-anchor="start">Приблизительная</text>
+<circle cx="35" cy="672" r="5" fill="#d6409f"/>
+<text x="45" y="676" font-family="Inter" font-size="11" font-weight="600" fill="#3b4f49" text-anchor="start">Повторный выезд</text>
+<circle cx="165" cy="672" r="5" fill="#3b82f6"/>
+<text x="175" y="676" font-family="Inter" font-size="11" font-weight="600" fill="#3b4f49" text-anchor="start">вы здесь · точность 9 м</text>
+<rect x="0" y="740" width="375" height="72" rx="0" fill="#ffffff" stroke="#e3e9e6" stroke-width="1"/>
+<text x="94" y="771" font-family="Inter" font-size="15" font-weight="600" fill="#74867f" text-anchor="middle">☰</text>
+<text x="94" y="798" font-family="Inter" font-size="11.5" font-weight="600" fill="#74867f" text-anchor="middle">Маршрут</text>
+<rect x="168" y="750" width="92" height="30" rx="15" fill="#0f766e" fill-opacity="0.12"/>
+<text x="214" y="771" font-family="Inter" font-size="15" font-weight="600" fill="#0f766e" text-anchor="middle">◎</text>
+<text x="214" y="798" font-family="Inter" font-size="11.5" font-weight="600" fill="#0f766e" text-anchor="middle">Карта</text>
+<circle cx="318" cy="722" r="30" fill="#0f766e"/>
+<text x="318" y="732" font-family="Inter" font-size="30" font-weight="500" fill="#ffffff" text-anchor="middle">+</text>
+</g>
+<g id="03 · Обходчик · Карточка площадки" transform="translate(910 0)">
+<rect x="0" y="0" width="375" height="812" fill="#eef2f0"/>
+<rect x="16" y="14" width="36" height="36" rx="12" fill="url(#mg)"/>
+<text x="34" y="38" font-family="Manrope" font-size="16" font-weight="800" fill="#ffffff" text-anchor="middle">К</text>
+<rect x="110" y="14" width="190" height="36" rx="12" fill="#ffffff" stroke="#e3e9e6" stroke-width="1"/>
+<rect x="114" y="18" width="92" height="28" rx="9" fill="#0b1f1a"/>
+<text x="160" y="37" font-family="Inter" font-size="12.5" font-weight="600" fill="#ffffff" text-anchor="middle">Обходчик</text>
+<text x="253" y="37" font-family="Inter" font-size="12.5" font-weight="600" fill="#3b4f49" text-anchor="middle">Оператор</text>
+<rect x="311" y="14" width="48" height="36" rx="12" fill="#ffffff" stroke="#e3e9e6" stroke-width="1"/>
+<text x="335" y="37" font-family="Inter" font-size="12" font-weight="700" fill="#3b4f49" text-anchor="middle">CSV</text>
+<rect x="0" y="0" width="375" height="812" rx="0" fill="#0b1f1a" fill-opacity="0.45"/>
+<rect x="0" y="36" width="375" height="806" rx="24" fill="#ffffff"/>
+<rect x="167.5" y="44" width="40" height="4" rx="2" fill="#e3e9e6"/>
+<rect x="16" y="60" width="44" height="44" rx="12" fill="#f59e0b"/>
+<text x="70" y="82" font-family="Manrope" font-size="20" font-weight="800" fill="#0b1f1a" text-anchor="start">P-000014</text>
+<text x="70" y="100" font-family="Inter" font-size="13" font-weight="400" fill="#74867f" text-anchor="start">мкр. Демо-1, 63</text>
+<rect x="249.8" y="70" width="109.2" height="24" rx="12" fill="#f59e0b" fill-opacity="0.13"/>
+<circle cx="261.8" cy="82" r="4" fill="#f59e0b"/>
+<text x="270.8" y="86" font-family="Inter" font-size="11.5" font-weight="600" fill="#f59e0b" text-anchor="start">Нет координат</text>
+<rect x="16" y="116" width="33.2" height="26" rx="8" fill="#eef2f0"/>
+<text x="26" y="133" font-family="Inter" font-size="11.5" font-weight="500" fill="#3b4f49" text-anchor="start">Юг</text>
+<rect x="55.2" y="116" width="99.19999999999999" height="26" rx="8" fill="#eef2f0"/>
+<text x="65.2" y="133" font-family="Inter" font-size="11.5" font-weight="500" fill="#3b4f49" text-anchor="start">4 контейнера</text>
+<rect x="160.39999999999998" y="116" width="99.19999999999999" height="26" rx="8" fill="#eef2f0"/>
+<text x="170.39999999999998" y="133" font-family="Inter" font-size="11.5" font-weight="500" fill="#3b4f49" text-anchor="start">1 раз в день</text>
+<rect x="265.59999999999997" y="116" width="99.19999999999999" height="26" rx="8" fill="#eef2f0"/>
+<text x="275.59999999999997" y="133" font-family="Inter" font-size="11.5" font-weight="500" fill="#3b4f49" text-anchor="start">Перевозчик 1</text>
+<rect x="16" y="152" width="343" height="50" rx="12" fill="#f59e0b" fill-opacity="0.14"/>
+<text x="28" y="172" font-family="Inter" font-size="12" font-weight="500" fill="#8a5a00" text-anchor="start">Почему в маршруте: нет координат — вывоз не</text>
+<text x="28" y="190" font-family="Inter" font-size="12" font-weight="500" fill="#8a5a00" text-anchor="start">засчитывается никогда. Вывоз каждый день.</text>
+<rect x="16" y="212" width="343" height="174" rx="18" fill="#ffffff" stroke="#e3e9e6" stroke-width="1"/>
+<circle cx="42" cy="240" r="12" fill="#12a150"/>
+<text x="42" y="245" font-family="Inter" font-size="13" font-weight="700" fill="#ffffff" text-anchor="middle">✓</text>
+<text x="64" y="236" font-family="Inter" font-size="14" font-weight="600" fill="#0b1f1a" text-anchor="start">Встаньте у контейнеров и нажмите</text>
+<text x="64" y="254" font-family="Inter" font-size="14" font-weight="600" fill="#0b1f1a" text-anchor="start">«Я на месте»</text>
+<text x="32" y="282" font-family="Inter" font-size="12" font-weight="500" fill="#74867f" text-anchor="start">Точность GPS</text>
+<text x="343" y="282" font-family="Manrope" font-size="14" font-weight="800" fill="#12a150" text-anchor="end">9 м</text>
+<rect x="32" y="292" width="311" height="8" rx="4" fill="#eef2f0"/>
+<rect x="32" y="292" width="250" height="8" rx="4" fill="#12a150"/>
+<rect x="232" y="288" width="2" height="16" rx="0" fill="#0b1f1a"/>
+<text x="32" y="318" font-family="Inter" font-size="11" font-weight="400" fill="#74867f" text-anchor="start">порог 20 м · замер 0:12 назад</text>
+<rect x="32" y="328" width="150" height="46" rx="10" fill="#eef2f0"/>
+<text x="42" y="344" font-family="Inter" font-size="10" font-weight="500" fill="#74867f" text-anchor="start">Координаты</text>
+<text x="42" y="364" font-family="Inter" font-size="12.5" font-weight="700" fill="#0b1f1a" text-anchor="start">53.24718, 69.41276</text>
+<rect x="192" y="328" width="151" height="46" rx="10" fill="#eef2f0"/>
+<text x="202" y="344" font-family="Inter" font-size="10" font-weight="500" fill="#74867f" text-anchor="start">Сдвиг</text>
+<text x="202" y="364" font-family="Inter" font-size="12.5" font-weight="700" fill="#0b1f1a" text-anchor="start">—</text>
+<rect x="16" y="396" width="343" height="140" rx="18" fill="#ffffff" stroke="#e3e9e6" stroke-width="1"/>
+<circle cx="42" cy="424" r="12" fill="#12a150"/>
+<text x="42" y="429" font-family="Inter" font-size="13" font-weight="700" fill="#ffffff" text-anchor="middle">✓</text>
+<text x="64" y="429" font-family="Inter" font-size="14" font-weight="600" fill="#0b1f1a" text-anchor="start">Сфотографируйте площадку</text>
+<text x="343" y="429" font-family="Inter" font-size="11" font-weight="700" fill="#e5484d" text-anchor="end">обязательно</text>
+<rect x="32" y="448" width="84" height="70" rx="10" fill="url(#mph)"/>
+<rect x="32" y="504" width="84" height="14" rx="0" fill="#000000" fill-opacity="0.55"/>
+<text x="36" y="514" font-family="Inter" font-size="7.5" font-weight="600" fill="#ffffff" text-anchor="start">P-000014 · 14:32</text>
+<text x="128" y="470" font-family="Inter" font-size="13" font-weight="700" fill="#12a150" text-anchor="start">Фото чёткое</text>
+<text x="128" y="490" font-family="Inter" font-size="11" font-weight="400" fill="#74867f" text-anchor="start">46 КБ · штамп номера, времени</text>
+<text x="128" y="506" font-family="Inter" font-size="11" font-weight="400" fill="#74867f" text-anchor="start">и координат</text>
+<rect x="16" y="546" width="343" height="104" rx="18" fill="#ffffff" stroke="#e3e9e6" stroke-width="1"/>
+<circle cx="42" cy="574" r="12" fill="#0f766e"/>
+<text x="42" y="579" font-family="Inter" font-size="12" font-weight="700" fill="#ffffff" text-anchor="middle">3</text>
+<text x="64" y="579" font-family="Inter" font-size="14" font-weight="600" fill="#0b1f1a" text-anchor="start">Комментарий</text>
+<text x="343" y="579" font-family="Inter" font-size="11" font-weight="600" fill="#74867f" text-anchor="end">по желанию</text>
+<rect x="32" y="594" width="311" height="44" rx="10" fill="#ffffff" stroke="#e3e9e6" stroke-width="1"/>
+<text x="44" y="621" font-family="Inter" font-size="13" font-weight="400" fill="#0b1f1a" text-anchor="start">Контейнеры стоят во дворе, за аркой</text>
+<text x="20" y="674" font-family="Inter" font-size="12" font-weight="500" fill="#12a150" text-anchor="start">✓  Точность 9 м ≤ 20 м</text>
+<text x="20" y="692" font-family="Inter" font-size="12" font-weight="500" fill="#12a150" text-anchor="start">✓  Замер свежий</text>
+<text x="20" y="710" font-family="Inter" font-size="12" font-weight="500" fill="#12a150" text-anchor="start">✓  Фото приложено</text>
+<rect x="16" y="740" width="112" height="48" rx="14" fill="#ffffff" stroke="#e3e9e6" stroke-width="1"/>
+<text x="72.0" y="769.0" font-family="Inter" font-size="15" font-weight="600" fill="#0b1f1a" text-anchor="middle">Не нашли</text>
+<rect x="136" y="740" width="223" height="48" rx="14" fill="#0f766e"/>
+<text x="247.5" y="769.0" font-family="Inter" font-size="15" font-weight="600" fill="#ffffff" text-anchor="middle">Отправить оператору</text>
+</g>
+<g id="04 · Обходчик · Не нашли / проблема" transform="translate(1365 0)">
+<rect x="0" y="0" width="375" height="812" fill="#eef2f0"/>
+<rect x="16" y="14" width="36" height="36" rx="12" fill="url(#mg)"/>
+<text x="34" y="38" font-family="Manrope" font-size="16" font-weight="800" fill="#ffffff" text-anchor="middle">К</text>
+<rect x="110" y="14" width="190" height="36" rx="12" fill="#ffffff" stroke="#e3e9e6" stroke-width="1"/>
+<rect x="114" y="18" width="92" height="28" rx="9" fill="#0b1f1a"/>
+<text x="160" y="37" font-family="Inter" font-size="12.5" font-weight="600" fill="#ffffff" text-anchor="middle">Обходчик</text>
+<text x="253" y="37" font-family="Inter" font-size="12.5" font-weight="600" fill="#3b4f49" text-anchor="middle">Оператор</text>
+<rect x="311" y="14" width="48" height="36" rx="12" fill="#ffffff" stroke="#e3e9e6" stroke-width="1"/>
+<text x="335" y="37" font-family="Inter" font-size="12" font-weight="700" fill="#3b4f49" text-anchor="middle">CSV</text>
+<rect x="0" y="0" width="375" height="812" rx="0" fill="#0b1f1a" fill-opacity="0.45"/>
+<rect x="0" y="150" width="375" height="692" rx="24" fill="#ffffff"/>
+<rect x="167.5" y="158" width="40" height="4" rx="2" fill="#e3e9e6"/>
+<text x="16" y="190" font-family="Manrope" font-size="18" font-weight="800" fill="#0b1f1a" text-anchor="start">Не нашли площадку P-000014</text>
+<text x="16" y="210" font-family="Inter" font-size="12.5" font-weight="400" fill="#74867f" text-anchor="start">Оператор проверит и решит, что делать с точкой</text>
+<rect x="16" y="226" width="343" height="42" rx="12" fill="#ffffff" stroke="#e3e9e6" stroke-width="1"/>
+<circle cx="36" cy="247" r="8" fill="#ffffff" stroke="#e3e9e6" stroke-width="2"/>
+<text x="54" y="252" font-family="Inter" font-size="13.5" font-weight="500" fill="#0b1f1a" text-anchor="start">Нет контейнеров по адресу</text>
+<rect x="16" y="276" width="343" height="42" rx="12" fill="#e5484d" fill-opacity="0.07" stroke="#e5484d" stroke-width="1"/>
+<circle cx="36" cy="297" r="8" fill="#ffffff" stroke="#e5484d" stroke-width="2"/>
+<circle cx="36" cy="297" r="4" fill="#e5484d"/>
+<text x="54" y="302" font-family="Inter" font-size="13.5" font-weight="600" fill="#0b1f1a" text-anchor="start">Адрес не совпадает</text>
+<rect x="16" y="326" width="343" height="42" rx="12" fill="#ffffff" stroke="#e3e9e6" stroke-width="1"/>
+<circle cx="36" cy="347" r="8" fill="#ffffff" stroke="#e3e9e6" stroke-width="2"/>
+<text x="54" y="352" font-family="Inter" font-size="13.5" font-weight="500" fill="#0b1f1a" text-anchor="start">Нет доступа (шлагбаум, двор)</text>
+<rect x="16" y="376" width="343" height="42" rx="12" fill="#ffffff" stroke="#e3e9e6" stroke-width="1"/>
+<circle cx="36" cy="397" r="8" fill="#ffffff" stroke="#e3e9e6" stroke-width="2"/>
+<text x="54" y="402" font-family="Inter" font-size="13.5" font-weight="500" fill="#0b1f1a" text-anchor="start">Площадка перенесена</text>
+<rect x="16" y="426" width="343" height="42" rx="12" fill="#ffffff" stroke="#e3e9e6" stroke-width="1"/>
+<circle cx="36" cy="447" r="8" fill="#ffffff" stroke="#e3e9e6" stroke-width="2"/>
+<text x="54" y="452" font-family="Inter" font-size="13.5" font-weight="500" fill="#0b1f1a" text-anchor="start">Контейнеры другого перевозчика</text>
+<rect x="16" y="476" width="343" height="42" rx="12" fill="#ffffff" stroke="#e3e9e6" stroke-width="1"/>
+<circle cx="36" cy="497" r="8" fill="#ffffff" stroke="#e3e9e6" stroke-width="2"/>
+<text x="54" y="502" font-family="Inter" font-size="13.5" font-weight="500" fill="#0b1f1a" text-anchor="start">Другое</text>
+<text x="16" y="548" font-family="Inter" font-size="13" font-weight="600" fill="#0b1f1a" text-anchor="start">Что не так</text>
+<rect x="16" y="558" width="343" height="70" rx="12" fill="#ffffff" stroke="#e3e9e6" stroke-width="1"/>
+<text x="28" y="582" font-family="Inter" font-size="13" font-weight="400" fill="#0b1f1a" text-anchor="start">Дом 63 снесён, контейнеры у дома 65 —</text>
+<text x="28" y="600" font-family="Inter" font-size="13" font-weight="400" fill="#0b1f1a" text-anchor="start">может, это они?</text>
+<text x="16" y="648" font-family="Inter" font-size="11.5" font-weight="400" fill="#74867f" text-anchor="start">Описание обязательно, от 5 символов. Точка уйдёт</text>
+<text x="16" y="664" font-family="Inter" font-size="11.5" font-weight="400" fill="#74867f" text-anchor="start">оператору во вкладку «Проблемы».</text>
+<rect x="16" y="740" width="112" height="48" rx="14" fill="#ffffff" stroke="#e3e9e6" stroke-width="1"/>
+<text x="72.0" y="769.0" font-family="Inter" font-size="15" font-weight="600" fill="#0b1f1a" text-anchor="middle">Отмена</text>
+<rect x="136" y="740" width="223" height="48" rx="14" fill="#e5484d"/>
+<text x="247.5" y="769.0" font-family="Inter" font-size="15" font-weight="600" fill="#ffffff" text-anchor="middle">Сообщить оператору</text>
+</g>
+<g id="05 · Обходчик · Новая площадка" transform="translate(1820 0)">
+<rect x="0" y="0" width="375" height="812" fill="#eef2f0"/>
+<rect x="16" y="14" width="36" height="36" rx="12" fill="url(#mg)"/>
+<text x="34" y="38" font-family="Manrope" font-size="16" font-weight="800" fill="#ffffff" text-anchor="middle">К</text>
+<rect x="110" y="14" width="190" height="36" rx="12" fill="#ffffff" stroke="#e3e9e6" stroke-width="1"/>
+<rect x="114" y="18" width="92" height="28" rx="9" fill="#0b1f1a"/>
+<text x="160" y="37" font-family="Inter" font-size="12.5" font-weight="600" fill="#ffffff" text-anchor="middle">Обходчик</text>
+<text x="253" y="37" font-family="Inter" font-size="12.5" font-weight="600" fill="#3b4f49" text-anchor="middle">Оператор</text>
+<rect x="311" y="14" width="48" height="36" rx="12" fill="#ffffff" stroke="#e3e9e6" stroke-width="1"/>
+<text x="335" y="37" font-family="Inter" font-size="12" font-weight="700" fill="#3b4f49" text-anchor="middle">CSV</text>
+<rect x="0" y="0" width="375" height="812" rx="0" fill="#0b1f1a" fill-opacity="0.45"/>
+<rect x="0" y="90" width="375" height="752" rx="24" fill="#ffffff"/>
+<rect x="167.5" y="98" width="40" height="4" rx="2" fill="#e3e9e6"/>
+<text x="16" y="130" font-family="Manrope" font-size="18" font-weight="800" fill="#0b1f1a" text-anchor="start">Новая площадка</text>
+<text x="16" y="150" font-family="Inter" font-size="12.5" font-weight="400" fill="#74867f" text-anchor="start">Её нет в реестре — оператор заведёт номер</text>
+<rect x="16" y="164" width="343" height="64" rx="14" fill="#eef2f0"/>
+<text x="28" y="186" font-family="Inter" font-size="12" font-weight="500" fill="#74867f" text-anchor="start">Точность GPS</text>
+<text x="347" y="186" font-family="Manrope" font-size="14" font-weight="800" fill="#12a150" text-anchor="end">12 м</text>
+<rect x="28" y="198" width="319" height="8" rx="4" fill="#ffffff"/>
+<rect x="28" y="198" width="230" height="8" rx="4" fill="#12a150"/>
+<text x="28" y="222" font-family="Inter" font-size="11" font-weight="600" fill="#3b4f49" text-anchor="start">53.25190, 69.39844</text>
+<rect x="16" y="238" width="343" height="52" rx="12" fill="#f59e0b" fill-opacity="0.14"/>
+<text x="28" y="259" font-family="Inter" font-size="12" font-weight="600" fill="#8a5a00" text-anchor="start">В 38 м уже есть площадка P-000021.</text>
+<text x="28" y="277" font-family="Inter" font-size="12" font-weight="500" fill="#8a5a00" text-anchor="start">Проверьте, не она ли это.</text>
+<text x="16" y="310" font-family="Inter" font-size="12" font-weight="600" fill="#3b4f49" text-anchor="start">Адрес или ориентир</text>
+<rect x="16" y="318" width="343" height="42" rx="12" fill="#ffffff" stroke="#e3e9e6" stroke-width="1"/>
+<text x="28" y="344" font-family="Inter" font-size="13.5" font-weight="400" fill="#0b1f1a" text-anchor="start">ул. Учебная, 4, за магазином</text>
+<text x="16" y="378" font-family="Inter" font-size="12" font-weight="600" fill="#3b4f49" text-anchor="start">Контейнеров</text>
+<rect x="16" y="386" width="343" height="42" rx="12" fill="#ffffff" stroke="#e3e9e6" stroke-width="1"/>
+<text x="28" y="412" font-family="Inter" font-size="13.5" font-weight="400" fill="#0b1f1a" text-anchor="start">3</text>
+<text x="16" y="446" font-family="Inter" font-size="12" font-weight="600" fill="#3b4f49" text-anchor="start">Перевозчик</text>
+<rect x="16" y="454" width="343" height="42" rx="12" fill="#ffffff" stroke="#e3e9e6" stroke-width="1"/>
+<text x="28" y="480" font-family="Inter" font-size="13.5" font-weight="400" fill="#0b1f1a" text-anchor="start">Перевозчик 1</text>
+<rect x="16" y="514" width="343" height="92" rx="14" fill="#0f766e" fill-opacity="0.06" stroke="#0f766e" stroke-width="1" stroke-dasharray="6 5"/>
+<text x="187" y="554" font-family="Inter" font-size="13.5" font-weight="600" fill="#0f766e" text-anchor="middle">Сфотографировать площадку</text>
+<text x="187" y="576" font-family="Inter" font-size="11" font-weight="400" fill="#74867f" text-anchor="middle">обязательно · со штампом координат</text>
+<rect x="16" y="618" width="343" height="42" rx="12" fill="#ffffff" stroke="#e3e9e6" stroke-width="1"/>
+<text x="28" y="644" font-family="Inter" font-size="13" font-weight="400" fill="#74867f" text-anchor="start">Комментарий (по желанию)</text>
+<rect x="16" y="740" width="112" height="48" rx="14" fill="#ffffff" stroke="#e3e9e6" stroke-width="1"/>
+<text x="72.0" y="769.0" font-family="Inter" font-size="15" font-weight="600" fill="#0b1f1a" text-anchor="middle">Отмена</text>
+<rect x="136" y="740" width="223" height="48" rx="14" fill="#0f766e"/>
+<text x="247.5" y="769.0" font-family="Inter" font-size="15" font-weight="600" fill="#ffffff" text-anchor="middle">Отправить заявку</text>
+</g>
+<g id="06 · Оператор" transform="translate(0 1000)">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#14b8a6"/><stop offset="1" stop-color="#063b35"/></linearGradient><linearGradient id="ph" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#94a89a"/><stop offset="1" stop-color="#47574f"/></linearGradient></defs>
+<g transform="scale(1.2)">
+<rect id="06 · Оператор" x="0" y="0" width="1600" height="900" rx="0" fill="#eef2f0"/>
+<rect x="24" y="14" width="36" height="36" rx="12" fill="url(#g)"/>
+<text x="42" y="38" font-family="Manrope" font-size="16" font-weight="800" fill="#ffffff" text-anchor="middle">К</text>
+<text x="70" y="31" font-family="Manrope" font-size="19" font-weight="800" fill="#0b1f1a" text-anchor="start">Контур</text>
+<text x="70" y="46" font-family="Inter" font-size="11" font-weight="400" fill="#74867f" text-anchor="start">уточнение координат площадок</text>
+<rect x="680" y="12" width="240" height="40" rx="14" fill="#ffffff" stroke="#e3e9e6" stroke-width="1"/>
+<text x="740" y="37" font-family="Inter" font-size="13" font-weight="600" fill="#3b4f49" text-anchor="middle">Обходчик</text>
+<rect x="802" y="16" width="114" height="32" rx="10" fill="#0b1f1a"/>
+<text x="859" y="37" font-family="Inter" font-size="13" font-weight="600" fill="#ffffff" text-anchor="middle">Оператор · 6</text>
+<rect x="1430" y="10" width="146" height="44" rx="14" fill="#ffffff" stroke="#e3e9e6" stroke-width="1"/>
+<text x="1503.0" y="37" font-family="Inter" font-size="14" font-weight="600" fill="#0b1f1a" text-anchor="middle">Выгрузить CSV</text>
+<rect x="24" y="70" width="88.0" height="36" rx="12" fill="#0b1f1a"/>
+<text x="38" y="93" font-family="Inter" font-size="13" font-weight="600" fill="#ffffff" text-anchor="start">Точки</text>
+<rect x="82.0" y="79" width="20" height="18" rx="9" fill="#ffffff" fill-opacity="0.2"/>
+<text x="92.0" y="92" font-family="Inter" font-size="11" font-weight="700" fill="#ffffff" text-anchor="middle">3</text>
+<rect x="120.0" y="70" width="110.8" height="36" rx="12" fill="#ffffff" stroke="#e3e9e6" stroke-width="1"/>
+<text x="134.0" y="93" font-family="Inter" font-size="13" font-weight="600" fill="#3b4f49" text-anchor="start">Проблемы</text>
+<rect x="200.8" y="79" width="20" height="18" rx="9" fill="#eef2f0"/>
+<text x="210.8" y="92" font-family="Inter" font-size="11" font-weight="700" fill="#3b4f49" text-anchor="middle">2</text>
+<rect x="238.8" y="70" width="88.0" height="36" rx="12" fill="#ffffff" stroke="#e3e9e6" stroke-width="1"/>
+<text x="252.8" y="93" font-family="Inter" font-size="13" font-weight="600" fill="#3b4f49" text-anchor="start">Новые</text>
+<rect x="296.8" y="79" width="20" height="18" rx="9" fill="#eef2f0"/>
+<text x="306.8" y="92" font-family="Inter" font-size="11" font-weight="700" fill="#3b4f49" text-anchor="middle">1</text>
+<rect x="334.8" y="70" width="103.19999999999999" height="36" rx="12" fill="#ffffff" stroke="#e3e9e6" stroke-width="1"/>
+<text x="348.8" y="93" font-family="Inter" font-size="13" font-weight="600" fill="#3b4f49" text-anchor="start">История</text>
+<rect x="408.0" y="79" width="20" height="18" rx="9" fill="#eef2f0"/>
+<text x="418.0" y="92" font-family="Inter" font-size="11" font-weight="700" fill="#3b4f49" text-anchor="middle">9</text>
+<rect x="1060" y="74" width="97" height="28" rx="10" fill="#ffffff" stroke="#e3e9e6" stroke-width="1"/>
+<text x="1070" y="92" font-family="Inter" font-size="12" font-weight="500" fill="#3b4f49" text-anchor="start">Север</text>
+<text x="1147" y="92" font-family="Inter" font-size="12" font-weight="700" fill="#0f766e" text-anchor="end">4/12</text>
+<rect x="1165" y="74" width="76" height="28" rx="10" fill="#ffffff" stroke="#e3e9e6" stroke-width="1"/>
+<text x="1175" y="92" font-family="Inter" font-size="12" font-weight="500" fill="#3b4f49" text-anchor="start">Юг</text>
+<text x="1231" y="92" font-family="Inter" font-size="12" font-weight="700" fill="#0f766e" text-anchor="end">2/12</text>
+<rect x="1249" y="74" width="104" height="28" rx="10" fill="#ffffff" stroke="#e3e9e6" stroke-width="1"/>
+<text x="1259" y="92" font-family="Inter" font-size="12" font-weight="500" fill="#3b4f49" text-anchor="start">Восток</text>
+<text x="1343" y="92" font-family="Inter" font-size="12" font-weight="700" fill="#0f766e" text-anchor="end">1/12</text>
+<rect x="1361" y="74" width="97" height="28" rx="10" fill="#ffffff" stroke="#e3e9e6" stroke-width="1"/>
+<text x="1371" y="92" font-family="Inter" font-size="12" font-weight="500" fill="#3b4f49" text-anchor="start">Запад</text>
+<text x="1448" y="92" font-family="Inter" font-size="12" font-weight="700" fill="#0f766e" text-anchor="end">1/12</text>
+<rect x="1466" y="74" width="97" height="28" rx="10" fill="#ffffff" stroke="#e3e9e6" stroke-width="1"/>
+<text x="1476" y="92" font-family="Inter" font-size="12" font-weight="500" fill="#3b4f49" text-anchor="start">Центр</text>
+<text x="1553" y="92" font-family="Inter" font-size="12" font-weight="700" fill="#0f766e" text-anchor="end">1/12</text>
+<rect id="Очередь" x="24" y="122" width="360" height="754" rx="18" fill="#ffffff" stroke="#e3e9e6" stroke-width="1"/>
+<text x="44" y="156" font-family="Manrope" font-size="18" font-weight="800" fill="#0b1f1a" text-anchor="start">Точки на проверке</text>
+<text x="44" y="178" font-family="Inter" font-size="12" font-weight="400" fill="#74867f" text-anchor="start">Новые координаты от экипажей.</text>
+<text x="44" y="194" font-family="Inter" font-size="12" font-weight="400" fill="#74867f" text-anchor="start">Откройте и примите решение.</text>
+<rect x="40" y="214" width="328" height="66" rx="16" fill="#ffffff" stroke="#e3e9e6" stroke-width="1"/>
+<rect x="54" y="231" width="32" height="32" rx="10" fill="#eef2f0"/>
+<text x="70" y="252" font-family="Inter" font-size="13" font-weight="700" fill="#3b4f49" text-anchor="middle">4</text>
+<text x="98" y="243" font-family="Inter" font-size="13" font-weight="600" fill="#0b1f1a" text-anchor="start">P-000014 · мкр. Демо-1, 63</text>
+<text x="98" y="262" font-family="Inter" font-size="12" font-weight="400" fill="#74867f" text-anchor="start">Юг · 9 м · 14:32</text>
+<rect x="40" y="290" width="328" height="66" rx="16" fill="#ffffff" stroke="#e3e9e6" stroke-width="1"/>
+<rect x="40" y="290" width="328" height="66" rx="16" fill="none" stroke="#0f766e" stroke-width="2"/>
+<rect x="54" y="307" width="32" height="32" rx="10" fill="#eef2f0"/>
+<text x="70" y="328" font-family="Inter" font-size="13" font-weight="700" fill="#3b4f49" text-anchor="middle">5</text>
+<text x="98" y="319" font-family="Inter" font-size="13" font-weight="600" fill="#0b1f1a" text-anchor="start">P-000021 · ул. Учебная, 2</text>
+<text x="98" y="338" font-family="Inter" font-size="12" font-weight="400" fill="#74867f" text-anchor="start">Центр · сдвиг 186 м · 11 м · 13:05</text>
+<rect x="40" y="366" width="328" height="66" rx="16" fill="#ffffff" stroke="#e3e9e6" stroke-width="1"/>
+<rect x="54" y="383" width="32" height="32" rx="10" fill="#eef2f0"/>
+<text x="70" y="404" font-family="Inter" font-size="13" font-weight="700" fill="#3b4f49" text-anchor="middle">1</text>
+<text x="98" y="395" font-family="Inter" font-size="13" font-weight="600" fill="#0b1f1a" text-anchor="start">P-000059 · мкр. Демо-2, 2</text>
+<text x="98" y="414" font-family="Inter" font-size="12" font-weight="400" fill="#74867f" text-anchor="start">Север · сдвиг 4,8 км · 7 м · 12:40</text>
+<rect id="Карта (подложка OSM)" x="400" y="122" width="760" height="754" rx="18" fill="#edf0e8" stroke="#e3e9e6" stroke-width="1"/>
+<g id="Дороги">
+<rect x="400" y="260" width="760" height="18" rx="0" fill="#ffffff"/>
+<rect x="400" y="500" width="760" height="22" rx="0" fill="#ffffff"/>
+<rect x="400" y="720" width="760" height="14" rx="0" fill="#ffffff"/>
+<rect x="520" y="122" width="16" height="754" rx="0" fill="#ffffff"/>
+<rect x="730" y="122" width="22" height="754" rx="0" fill="#ffffff"/>
+<rect x="920" y="122" width="14" height="754" rx="0" fill="#ffffff"/>
+<rect x="1080" y="122" width="16" height="754" rx="0" fill="#ffffff"/>
+<rect x="400" y="370" width="760" height="8" rx="0" fill="#ffffff"/>
+</g>
+<rect id="Парк" x="780" y="560" width="150" height="110" rx="14" fill="#cce6c7"/>
+<g id="Маркер"><path d="M860 219C860 219 873 204.5 873 195A13 13 0 0 0 847 195C847 204.5 860 219 860 219Z" fill="#e5484d" stroke="#fff" stroke-width="2.5"/>
+</g>
+<g id="Маркер"><path d="M560 659C560 659 573 644.5 573 635A13 13 0 0 0 547 635C547 644.5 560 659 560 659Z" fill="#3b82f6" stroke="#fff" stroke-width="2.5"/>
+</g>
+<g id="Маркер"><path d="M960 739C960 739 973 724.5 973 715A13 13 0 0 0 947 715C947 724.5 960 739 960 739Z" fill="#12a150" stroke="#fff" stroke-width="2.5"/>
+</g>
+<g id="Маркер"><path d="M470 339C470 339 483 324.5 483 315A13 13 0 0 0 457 315C457 324.5 470 339 470 339Z" fill="#d6409f" stroke="#fff" stroke-width="2.5"/>
+</g>
+<rect x="416" y="138" width="470" height="40" rx="12" fill="#ffffff"/>
+<circle id="Радиус зачёта 100 м" cx="630" cy="410" r="110" fill="#3b82f6" fill-opacity="0.08" stroke="#3b82f6" stroke-width="1.5" stroke-dasharray="6 5"/>
+<line id="Сдвиг 186 м" x1="630" y1="410" x2="800" y2="320" stroke="#3b4f49" stroke-width="2" stroke-dasharray="6 4"/>
+<rect x="705" y="352" width="64" height="22" rx="8" fill="#ffffff"/>
+<text x="737" y="367" font-family="Inter" font-size="12" font-weight="700" fill="#3b4f49" text-anchor="middle">186 м</text>
+<circle id="Старая точка реестра" cx="630" cy="410" r="7" fill="#fff" stroke="#3b82f6" stroke-width="3"/>
+<circle id="Точность 11 м" cx="800" cy="320" r="22" fill="#8b5cf6" fill-opacity="0.15"/>
+<g id="Маркер"><path d="M800 321C800 321 813 306.5 813 297A13 13 0 0 0 787 297C787 306.5 800 321 800 321Z" fill="#8b5cf6" stroke="#fff" stroke-width="2.5"/>
+</g>
+<g id="Маркер"><path d="M940 459C940 459 953 444.5 953 435A13 13 0 0 0 927 435C927 444.5 940 459 940 459Z" fill="#f59e0b" stroke="#fff" stroke-width="2.5"/>
+</g>
+<text x="432" y="162" font-family="Inter" font-size="12" font-weight="600" fill="#3b82f6" text-anchor="start">○ старая точка</text>
+<text x="546.4" y="162" font-family="Inter" font-size="12" font-weight="600" fill="#8b5cf6" text-anchor="start">● новая точка экипажа</text>
+<text x="707.0" y="162" font-family="Inter" font-size="12" font-weight="600" fill="#3b82f6" text-anchor="start">- - радиус зачёта 100 м</text>
+<g transform="translate(160 0)">
+<rect id="Решение" x="1016" y="122" width="400" height="754" rx="18" fill="#ffffff" stroke="#e3e9e6" stroke-width="1"/>
+<text x="1036" y="158" font-family="Manrope" font-size="20" font-weight="800" fill="#0b1f1a" text-anchor="start">P-000021</text>
+<text x="1036" y="178" font-family="Inter" font-size="12" font-weight="400" fill="#74867f" text-anchor="start">ул. Учебная, 2 · Центр · Перевозчик 1</text>
+<rect x="1301.4" y="142" width="94.6" height="24" rx="12" fill="#8b5cf6" fill-opacity="0.12"/>
+<circle cx="1313.4" cy="154" r="4" fill="#8b5cf6"/>
+<text x="1322.4" y="158" font-family="Inter" font-size="12" font-weight="600" fill="#8b5cf6" text-anchor="start">У оператора</text>
+<rect id="Фото с места" x="1036" y="196" width="360" height="170" rx="14" fill="url(#ph)"/>
+<rect x="1036" y="340" width="360" height="26" rx="0" fill="#000000" fill-opacity="0.55"/>
+<text x="1046" y="357" font-family="Inter" font-size="11" font-weight="500" fill="#ffffff" text-anchor="start">P-000021 · 21.12 13:05 · 53.25612, 69.40180 · ±11 м</text>
+<rect x="1036" y="380" width="114" height="54" rx="10" fill="#eef2f0"/>
+<text x="1046" y="398" font-family="Inter" font-size="10" font-weight="500" fill="#74867f" text-anchor="start">Точность</text>
+<text x="1046" y="422" font-family="Manrope" font-size="15" font-weight="800" fill="#12a150" text-anchor="start">11 м</text>
+<rect x="1159" y="380" width="114" height="54" rx="10" fill="#eef2f0"/>
+<text x="1169" y="398" font-family="Inter" font-size="10" font-weight="500" fill="#74867f" text-anchor="start">Сдвиг</text>
+<text x="1169" y="422" font-family="Manrope" font-size="15" font-weight="800" fill="#f59e0b" text-anchor="start">186 м</text>
+<rect x="1282" y="380" width="114" height="54" rx="10" fill="#eef2f0"/>
+<text x="1292" y="398" font-family="Inter" font-size="10" font-weight="500" fill="#74867f" text-anchor="start">Резкость</text>
+<text x="1292" y="422" font-family="Manrope" font-size="15" font-weight="800" fill="#12a150" text-anchor="start">хорошая</text>
+<text x="1036" y="462" font-family="Inter" font-size="13" font-weight="600" fill="#0b1f1a" text-anchor="start">Автопроверка</text>
+<text x="1036" y="484" font-family="Inter" font-size="12" font-weight="500" fill="#12a150" text-anchor="start">✓  Точность ≤ 20 м</text>
+<text x="1036" y="504" font-family="Inter" font-size="12" font-weight="500" fill="#12a150" text-anchor="start">✓  Фото приложено, снято на месте</text>
+<text x="1036" y="524" font-family="Inter" font-size="12" font-weight="500" fill="#f59e0b" text-anchor="start">!  Сдвиг 186 м — в пределах ошибки реестра (≤ 400 м)</text>
+<text x="1036" y="544" font-family="Inter" font-size="12" font-weight="500" fill="#12a150" text-anchor="start">✓  Комментарий: «Площадка за ТЦ, у шлагбаума»</text>
+<text x="1036" y="600" font-family="Inter" font-size="13" font-weight="600" fill="#0b1f1a" text-anchor="start">Решение оператора</text>
+<rect x="1036" y="612" width="360" height="84" rx="12" fill="#ffffff" stroke="#e3e9e6" stroke-width="1"/>
+<text x="1048" y="636" font-family="Inter" font-size="13" font-weight="400" fill="#74867f" text-anchor="start">Причина обязательна при возврате (от 5 символов)</text>
+<rect x="1036" y="812" width="150" height="44" rx="14" fill="#ffffff" stroke="#e3e9e6" stroke-width="1"/>
+<text x="1111.0" y="839" font-family="Inter" font-size="14" font-weight="600" fill="#0b1f1a" text-anchor="middle">Вернуть на выезд</text>
+<rect x="1194" y="812" width="202" height="44" rx="14" fill="#0f766e"/>
+<text x="1295.0" y="839" font-family="Inter" font-size="14" font-weight="600" fill="#ffffff" text-anchor="middle">Принять в реестр ✓</text>
+</g></g>
+</g>
+</svg>
